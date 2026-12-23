@@ -1,0 +1,9 @@
+# dados: baixar na fonte (github.com/statsbomb/open-data) e rodar os scripts
+dados/
+# prints dos slides do curso: não republicar
+referencias/imagens/aula_*
+# registros de execução
+referencias/log_*.txt
+__pycache__/
+.ipynb_checkpoints/
+.venv/

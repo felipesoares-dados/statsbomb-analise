@@ -1,0 +1,10 @@
+{
+ "passes_avaliados": 4103274,
+ "mse_modelo": 0.00035085229319520295,
+ "mse_dummy": 0.00043057199218310416,
+ "auc_passe_gerou_chute_modelo": 0.9387921546012786,
+ "soma_xa_chute": 7450.330078125,
+ "soma_xa_modelo": 7362.625,
+ "passes_no_teto": 0,
+ "ganho_mse_vs_dummy_%": 18.514836179590567
+}

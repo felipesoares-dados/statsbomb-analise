@@ -1,0 +1,1658 @@
+{
+ "eventos": 14874171,
+ "arquivos": 4235,
+ "ids_duplicados": 0,
+ "colunas": {
+  "50_50_outcome_id": {
+   "tipos": {
+    "int": 15889
+   },
+   "linhas": 15889,
+   "tipos_de_evento": {
+    "50/50": 15889
+   }
+  },
+  "50_50_outcome_name": {
+   "tipos": {
+    "str": 15889
+   },
+   "linhas": 15889,
+   "tipos_de_evento": {
+    "50/50": 15889
+   }
+  },
+  "bad_behaviour_card_id": {
+   "tipos": {
+    "int": 2987
+   },
+   "linhas": 2987,
+   "tipos_de_evento": {
+    "Bad Behaviour": 2987
+   }
+  },
+  "bad_behaviour_card_name": {
+   "tipos": {
+    "str": 2987
+   },
+   "linhas": 2987,
+   "tipos_de_evento": {
+    "Bad Behaviour": 2987
+   }
+  },
+  "ball_receipt_outcome_id": {
+   "tipos": {
+    "int": 668665
+   },
+   "linhas": 668665,
+   "tipos_de_evento": {
+    "Ball Receipt*": 668665
+   }
+  },
+  "ball_receipt_outcome_name": {
+   "tipos": {
+    "str": 668665
+   },
+   "linhas": 668665,
+   "tipos_de_evento": {
+    "Ball Receipt*": 668665
+   }
+  },
+  "ball_recovery_offensive": {
+   "tipos": {
+    "bool": 1391
+   },
+   "linhas": 1391,
+   "tipos_de_evento": {
+    "Ball Recovery": 1391
+   }
+  },
+  "ball_recovery_recovery_failure": {
+   "tipos": {
+    "bool": 36196
+   },
+   "linhas": 36196,
+   "tipos_de_evento": {
+    "Ball Recovery": 36196
+   }
+  },
+  "block_deflection": {
+   "tipos": {
+    "bool": 4698
+   },
+   "linhas": 4698,
+   "tipos_de_evento": {
+    "Block": 4698
+   }
+  },
+  "block_offensive": {
+   "tipos": {
+    "bool": 2892
+   },
+   "linhas": 2892,
+   "tipos_de_evento": {
+    "Block": 2892
+   }
+  },
+  "block_save_block": {
+   "tipos": {
+    "bool": 677
+   },
+   "linhas": 677,
+   "tipos_de_evento": {
+    "Block": 677
+   }
+  },
+  "carry_end_location_x": {
+   "tipos": {
+    "float": 3204901
+   },
+   "linhas": 3204901,
+   "tipos_de_evento": {
+    "Carry": 3204901
+   }
+  },
+  "carry_end_location_y": {
+   "tipos": {
+    "float": 3204901
+   },
+   "linhas": 3204901,
+   "tipos_de_evento": {
+    "Carry": 3204901
+   }
+  },
+  "clearance_aerial_won": {
+   "tipos": {
+    "bool": 37630
+   },
+   "linhas": 37630,
+   "tipos_de_evento": {
+    "Clearance": 37630
+   }
+  },
+  "clearance_body_part_id": {
+   "tipos": {
+    "int": 189123
+   },
+   "linhas": 189123,
+   "tipos_de_evento": {
+    "Clearance": 189123
+   }
+  },
+  "clearance_body_part_name": {
+   "tipos": {
+    "str": 189123
+   },
+   "linhas": 189123,
+   "tipos_de_evento": {
+    "Clearance": 189123
+   }
+  },
+  "clearance_head": {
+   "tipos": {
+    "bool": 95957
+   },
+   "linhas": 95957,
+   "tipos_de_evento": {
+    "Clearance": 95957
+   }
+  },
+  "clearance_left_foot": {
+   "tipos": {
+    "bool": 33978
+   },
+   "linhas": 33978,
+   "tipos_de_evento": {
+    "Clearance": 33978
+   }
+  },
+  "clearance_other": {
+   "tipos": {
+    "bool": 1419
+   },
+   "linhas": 1419,
+   "tipos_de_evento": {
+    "Clearance": 1419
+   }
+  },
+  "clearance_right_foot": {
+   "tipos": {
+    "bool": 57769
+   },
+   "linhas": 57769,
+   "tipos_de_evento": {
+    "Clearance": 57769
+   }
+  },
+  "counterpress": {
+   "tipos": {
+    "bool": 486800
+   },
+   "linhas": 486800,
+   "tipos_de_evento": {
+    "Pressure": 287160,
+    "Duel": 84783,
+    "Foul Committed": 28365,
+    "Interception": 26851,
+    "Block": 24081,
+    "Dribbled Past": 20937,
+    "Pass": 12366,
+    "50/50": 2257
+   }
+  },
+  "dribble_no_touch": {
+   "tipos": {
+    "bool": 662
+   },
+   "linhas": 662,
+   "tipos_de_evento": {
+    "Dribble": 662
+   }
+  },
+  "dribble_nutmeg": {
+   "tipos": {
+    "bool": 8686
+   },
+   "linhas": 8686,
+   "tipos_de_evento": {
+    "Dribble": 8686
+   }
+  },
+  "dribble_outcome_id": {
+   "tipos": {
+    "int": 146706
+   },
+   "linhas": 146706,
+   "tipos_de_evento": {
+    "Dribble": 146706
+   }
+  },
+  "dribble_outcome_name": {
+   "tipos": {
+    "str": 146706
+   },
+   "linhas": 146706,
+   "tipos_de_evento": {
+    "Dribble": 146706
+   }
+  },
+  "dribble_overrun": {
+   "tipos": {
+    "bool": 9426
+   },
+   "linhas": 9426,
+   "tipos_de_evento": {
+    "Dribble": 9426
+   }
+  },
+  "duel_outcome_id": {
+   "tipos": {
+    "int": 165906
+   },
+   "linhas": 165906,
+   "tipos_de_evento": {
+    "Duel": 165906
+   }
+  },
+  "duel_outcome_name": {
+   "tipos": {
+    "str": 165906
+   },
+   "linhas": 165906,
+   "tipos_de_evento": {
+    "Duel": 165906
+   }
+  },
+  "duel_type_id": {
+   "tipos": {
+    "int": 310493
+   },
+   "linhas": 310493,
+   "tipos_de_evento": {
+    "Duel": 310493
+   }
+  },
+  "duel_type_name": {
+   "tipos": {
+    "str": 310493
+   },
+   "linhas": 310493,
+   "tipos_de_evento": {
+    "Duel": 310493
+   }
+  },
+  "duration": {
+   "tipos": {
+    "float": 10996286
+   },
+   "linhas": 10996286,
+   "tipos_de_evento": {
+    "Pass": 4103272,
+    "Carry": 3204897,
+    "Pressure": 1394690,
+    "Ball Recovery": 455008,
+    "Duel": 307047,
+    "Clearance": 193984,
+    "Block": 166279,
+    "Dribble": 144334
+   }
+  },
+  "foul_committed_advantage": {
+   "tipos": {
+    "bool": 13016
+   },
+   "linhas": 13016,
+   "tipos_de_evento": {
+    "Foul Committed": 13016
+   }
+  },
+  "foul_committed_card_id": {
+   "tipos": {
+    "int": 13375
+   },
+   "linhas": 13375,
+   "tipos_de_evento": {
+    "Foul Committed": 13375
+   }
+  },
+  "foul_committed_card_name": {
+   "tipos": {
+    "str": 13375
+   },
+   "linhas": 13375,
+   "tipos_de_evento": {
+    "Foul Committed": 13375
+   }
+  },
+  "foul_committed_offensive": {
+   "tipos": {
+    "bool": 3777
+   },
+   "linhas": 3777,
+   "tipos_de_evento": {
+    "Foul Committed": 3777
+   }
+  },
+  "foul_committed_penalty": {
+   "tipos": {
+    "bool": 1180
+   },
+   "linhas": 1180,
+   "tipos_de_evento": {
+    "Foul Committed": 1180
+   }
+  },
+  "foul_committed_type_id": {
+   "tipos": {
+    "int": 6822
+   },
+   "linhas": 6822,
+   "tipos_de_evento": {
+    "Foul Committed": 6822
+   }
+  },
+  "foul_committed_type_name": {
+   "tipos": {
+    "str": 6822
+   },
+   "linhas": 6822,
+   "tipos_de_evento": {
+    "Foul Committed": 6822
+   }
+  },
+  "foul_won_advantage": {
+   "tipos": {
+    "bool": 12896
+   },
+   "linhas": 12896,
+   "tipos_de_evento": {
+    "Foul Won": 12896
+   }
+  },
+  "foul_won_defensive": {
+   "tipos": {
+    "bool": 32586
+   },
+   "linhas": 32586,
+   "tipos_de_evento": {
+    "Foul Won": 32586
+   }
+  },
+  "foul_won_penalty": {
+   "tipos": {
+    "bool": 956
+   },
+   "linhas": 956,
+   "tipos_de_evento": {
+    "Foul Won": 956
+   }
+  },
+  "goalkeeper_body_part_id": {
+   "tipos": {
+    "int": 30640
+   },
+   "linhas": 30640,
+   "tipos_de_evento": {
+    "Goal Keeper": 30640
+   }
+  },
+  "goalkeeper_body_part_name": {
+   "tipos": {
+    "str": 30640
+   },
+   "linhas": 30640,
+   "tipos_de_evento": {
+    "Goal Keeper": 30640
+   }
+  },
+  "goalkeeper_end_location_x": {
+   "tipos": {
+    "float": 69494
+   },
+   "linhas": 69494,
+   "tipos_de_evento": {
+    "Goal Keeper": 69494
+   }
+  },
+  "goalkeeper_end_location_y": {
+   "tipos": {
+    "float": 69494
+   },
+   "linhas": 69494,
+   "tipos_de_evento": {
+    "Goal Keeper": 69494
+   }
+  },
+  "goalkeeper_lost_in_play": {
+   "tipos": {
+    "bool": 78
+   },
+   "linhas": 78,
+   "tipos_de_evento": {
+    "Goal Keeper": 78
+   }
+  },
+  "goalkeeper_lost_out": {
+   "tipos": {
+    "bool": 32
+   },
+   "linhas": 32,
+   "tipos_de_evento": {
+    "Goal Keeper": 32
+   }
+  },
+  "goalkeeper_outcome_id": {
+   "tipos": {
+    "int": 62773
+   },
+   "linhas": 62773,
+   "tipos_de_evento": {
+    "Goal Keeper": 62773
+   }
+  },
+  "goalkeeper_outcome_name": {
+   "tipos": {
+    "str": 62773
+   },
+   "linhas": 62773,
+   "tipos_de_evento": {
+    "Goal Keeper": 62773
+   }
+  },
+  "goalkeeper_penalty_saved_to_post": {
+   "tipos": {
+    "bool": 10
+   },
+   "linhas": 10,
+   "tipos_de_evento": {
+    "Goal Keeper": 10
+   }
+  },
+  "goalkeeper_position_id": {
+   "tipos": {
+    "int": 108456
+   },
+   "linhas": 108456,
+   "tipos_de_evento": {
+    "Goal Keeper": 108456
+   }
+  },
+  "goalkeeper_position_name": {
+   "tipos": {
+    "str": 108456
+   },
+   "linhas": 108456,
+   "tipos_de_evento": {
+    "Goal Keeper": 108456
+   }
+  },
+  "goalkeeper_punched_out": {
+   "tipos": {
+    "bool": 762
+   },
+   "linhas": 762,
+   "tipos_de_evento": {
+    "Goal Keeper": 762
+   }
+  },
+  "goalkeeper_saved_to_post": {
+   "tipos": {
+    "bool": 4
+   },
+   "linhas": 4,
+   "tipos_de_evento": {
+    "Goal Keeper": 4
+   }
+  },
+  "goalkeeper_shot_saved_off_target": {
+   "tipos": {
+    "bool": 477
+   },
+   "linhas": 477,
+   "tipos_de_evento": {
+    "Goal Keeper": 477
+   }
+  },
+  "goalkeeper_shot_saved_to_post": {
+   "tipos": {
+    "bool": 386
+   },
+   "linhas": 386,
+   "tipos_de_evento": {
+    "Goal Keeper": 386
+   }
+  },
+  "goalkeeper_success_in_play": {
+   "tipos": {
+    "bool": 100
+   },
+   "linhas": 100,
+   "tipos_de_evento": {
+    "Goal Keeper": 100
+   }
+  },
+  "goalkeeper_success_out": {
+   "tipos": {
+    "bool": 18
+   },
+   "linhas": 18,
+   "tipos_de_evento": {
+    "Goal Keeper": 18
+   }
+  },
+  "goalkeeper_technique_id": {
+   "tipos": {
+    "int": 39010
+   },
+   "linhas": 39010,
+   "tipos_de_evento": {
+    "Goal Keeper": 39010
+   }
+  },
+  "goalkeeper_technique_name": {
+   "tipos": {
+    "str": 39010
+   },
+   "linhas": 39010,
+   "tipos_de_evento": {
+    "Goal Keeper": 39010
+   }
+  },
+  "goalkeeper_type_id": {
+   "tipos": {
+    "int": 132406
+   },
+   "linhas": 132406,
+   "tipos_de_evento": {
+    "Goal Keeper": 132406
+   }
+  },
+  "goalkeeper_type_name": {
+   "tipos": {
+    "str": 132406
+   },
+   "linhas": 132406,
+   "tipos_de_evento": {
+    "Goal Keeper": 132406
+   }
+  },
+  "half_end_early_video_end": {
+   "tipos": {
+    "bool": 10
+   },
+   "linhas": 10,
+   "tipos_de_evento": {
+    "Half End": 10
+   }
+  },
+  "half_start_late_video_start": {
+   "tipos": {
+    "bool": 94
+   },
+   "linhas": 94,
+   "tipos_de_evento": {
+    "Half Start": 94
+   }
+  },
+  "id": {
+   "tipos": {
+    "str": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "index": {
+   "tipos": {
+    "int": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "injury_stoppage_in_chain": {
+   "tipos": {
+    "bool": 2379
+   },
+   "linhas": 2379,
+   "tipos_de_evento": {
+    "Injury Stoppage": 2379
+   }
+  },
+  "interception_outcome_id": {
+   "tipos": {
+    "int": 96159
+   },
+   "linhas": 96159,
+   "tipos_de_evento": {
+    "Interception": 96159
+   }
+  },
+  "interception_outcome_name": {
+   "tipos": {
+    "str": 96159
+   },
+   "linhas": 96159,
+   "tipos_de_evento": {
+    "Interception": 96159
+   }
+  },
+  "location_x": {
+   "tipos": {
+    "float": 14757858
+   },
+   "linhas": 14757858,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "location_y": {
+   "tipos": {
+    "float": 14757858
+   },
+   "linhas": 14757858,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "minute": {
+   "tipos": {
+    "int": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "miscontrol_aerial_won": {
+   "tipos": {
+    "bool": 4871
+   },
+   "linhas": 4871,
+   "tipos_de_evento": {
+    "Miscontrol": 4871
+   }
+  },
+  "off_camera": {
+   "tipos": {
+    "bool": 189745
+   },
+   "linhas": 189745,
+   "tipos_de_evento": {
+    "Pass": 169862,
+    "Ball Recovery": 4807,
+    "Clearance": 2849,
+    "Miscontrol": 2408,
+    "Referee Ball-Drop": 1898,
+    "Foul Committed": 1695,
+    "Foul Won": 1516,
+    "Pressure": 1224
+   }
+  },
+  "out": {
+   "tipos": {
+    "bool": 128019
+   },
+   "linhas": 128019,
+   "tipos_de_evento": {
+    "Block": 47529,
+    "Clearance": 44145,
+    "Miscontrol": 24400,
+    "Ball Recovery": 4766,
+    "Pass": 2667,
+    "Shot": 1854,
+    "Dribble": 1054,
+    "Goal Keeper": 931
+   }
+  },
+  "pass_aerial_won": {
+   "tipos": {
+    "bool": 92892
+   },
+   "linhas": 92892,
+   "tipos_de_evento": {
+    "Pass": 92892
+   }
+  },
+  "pass_angle": {
+   "tipos": {
+    "float": 4103274
+   },
+   "linhas": 4103274,
+   "tipos_de_evento": {
+    "Pass": 4103274
+   }
+  },
+  "pass_assisted_shot_id": {
+   "tipos": {
+    "str": 75700
+   },
+   "linhas": 75700,
+   "tipos_de_evento": {
+    "Pass": 75700
+   }
+  },
+  "pass_backheel": {
+   "tipos": {
+    "bool": 723
+   },
+   "linhas": 723,
+   "tipos_de_evento": {
+    "Pass": 723
+   }
+  },
+  "pass_body_part_id": {
+   "tipos": {
+    "int": 3813140
+   },
+   "linhas": 3813140,
+   "tipos_de_evento": {
+    "Pass": 3813140
+   }
+  },
+  "pass_body_part_name": {
+   "tipos": {
+    "str": 3813140
+   },
+   "linhas": 3813140,
+   "tipos_de_evento": {
+    "Pass": 3813140
+   }
+  },
+  "pass_cross": {
+   "tipos": {
+    "bool": 98500
+   },
+   "linhas": 98500,
+   "tipos_de_evento": {
+    "Pass": 98500
+   }
+  },
+  "pass_cut_back": {
+   "tipos": {
+    "bool": 8490
+   },
+   "linhas": 8490,
+   "tipos_de_evento": {
+    "Pass": 8490
+   }
+  },
+  "pass_deflected": {
+   "tipos": {
+    "bool": 4311
+   },
+   "linhas": 4311,
+   "tipos_de_evento": {
+    "Pass": 4311
+   }
+  },
+  "pass_end_location_x": {
+   "tipos": {
+    "float": 4103274
+   },
+   "linhas": 4103274,
+   "tipos_de_evento": {
+    "Pass": 4103274
+   }
+  },
+  "pass_end_location_y": {
+   "tipos": {
+    "float": 4103274
+   },
+   "linhas": 4103274,
+   "tipos_de_evento": {
+    "Pass": 4103274
+   }
+  },
+  "pass_goal_assist": {
+   "tipos": {
+    "bool": 7814
+   },
+   "linhas": 7814,
+   "tipos_de_evento": {
+    "Pass": 7814
+   }
+  },
+  "pass_height_id": {
+   "tipos": {
+    "int": 4103274
+   },
+   "linhas": 4103274,
+   "tipos_de_evento": {
+    "Pass": 4103274
+   }
+  },
+  "pass_height_name": {
+   "tipos": {
+    "str": 4103274
+   },
+   "linhas": 4103274,
+   "tipos_de_evento": {
+    "Pass": 4103274
+   }
+  },
+  "pass_inswinging": {
+   "tipos": {
+    "bool": 16559
+   },
+   "linhas": 16559,
+   "tipos_de_evento": {
+    "Pass": 16559
+   }
+  },
+  "pass_length": {
+   "tipos": {
+    "float": 4103274
+   },
+   "linhas": 4103274,
+   "tipos_de_evento": {
+    "Pass": 4103274
+   }
+  },
+  "pass_miscommunication": {
+   "tipos": {
+    "bool": 2284
+   },
+   "linhas": 2284,
+   "tipos_de_evento": {
+    "Pass": 2284
+   }
+  },
+  "pass_no_touch": {
+   "tipos": {
+    "bool": 3627
+   },
+   "linhas": 3627,
+   "tipos_de_evento": {
+    "Pass": 3627
+   }
+  },
+  "pass_outcome_id": {
+   "tipos": {
+    "int": 925619
+   },
+   "linhas": 925619,
+   "tipos_de_evento": {
+    "Pass": 925619
+   }
+  },
+  "pass_outcome_name": {
+   "tipos": {
+    "str": 925619
+   },
+   "linhas": 925619,
+   "tipos_de_evento": {
+    "Pass": 925619
+   }
+  },
+  "pass_outswinging": {
+   "tipos": {
+    "bool": 12305
+   },
+   "linhas": 12305,
+   "tipos_de_evento": {
+    "Pass": 12305
+   }
+  },
+  "pass_recipient_id": {
+   "tipos": {
+    "int": 3847151
+   },
+   "linhas": 3847151,
+   "tipos_de_evento": {
+    "Pass": 3847151
+   }
+  },
+  "pass_recipient_name": {
+   "tipos": {
+    "str": 3847151
+   },
+   "linhas": 3847151,
+   "tipos_de_evento": {
+    "Pass": 3847151
+   }
+  },
+  "pass_shot_assist": {
+   "tipos": {
+    "bool": 67886
+   },
+   "linhas": 67886,
+   "tipos_de_evento": {
+    "Pass": 67886
+   }
+  },
+  "pass_straight": {
+   "tipos": {
+    "bool": 3523
+   },
+   "linhas": 3523,
+   "tipos_de_evento": {
+    "Pass": 3523
+   }
+  },
+  "pass_switch": {
+   "tipos": {
+    "bool": 108054
+   },
+   "linhas": 108054,
+   "tipos_de_evento": {
+    "Pass": 108054
+   }
+  },
+  "pass_technique_id": {
+   "tipos": {
+    "int": 52371
+   },
+   "linhas": 52371,
+   "tipos_de_evento": {
+    "Pass": 52371
+   }
+  },
+  "pass_technique_name": {
+   "tipos": {
+    "str": 52371
+   },
+   "linhas": 52371,
+   "tipos_de_evento": {
+    "Pass": 52371
+   }
+  },
+  "pass_through_ball": {
+   "tipos": {
+    "bool": 19984
+   },
+   "linhas": 19984,
+   "tipos_de_evento": {
+    "Pass": 19984
+   }
+  },
+  "pass_type_id": {
+   "tipos": {
+    "int": 867379
+   },
+   "linhas": 867379,
+   "tipos_de_evento": {
+    "Pass": 867379
+   }
+  },
+  "pass_type_name": {
+   "tipos": {
+    "str": 867379
+   },
+   "linhas": 867379,
+   "tipos_de_evento": {
+    "Pass": 867379
+   }
+  },
+  "period": {
+   "tipos": {
+    "int": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "play_pattern_id": {
+   "tipos": {
+    "int": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "play_pattern_name": {
+   "tipos": {
+    "str": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "player_id": {
+   "tipos": {
+    "int": 14809258
+   },
+   "linhas": 14809258,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "player_name": {
+   "tipos": {
+    "str": 14809258
+   },
+   "linhas": 14809258,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "player_off_permanent": {
+   "tipos": {
+    "bool": 48
+   },
+   "linhas": 48,
+   "tipos_de_evento": {
+    "Player Off": 48
+   }
+  },
+  "position_id": {
+   "tipos": {
+    "int": 14809258
+   },
+   "linhas": 14809258,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "position_name": {
+   "tipos": {
+    "str": 14809258
+   },
+   "linhas": 14809258,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "possession": {
+   "tipos": {
+    "int": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "possession_team_id": {
+   "tipos": {
+    "int": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "possession_team_name": {
+   "tipos": {
+    "str": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "related_events": {
+   "tipos": {
+    "list": 14224432
+   },
+   "linhas": 14224432,
+   "tipos_de_evento": {
+    "Pass": 4070636,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1258819,
+    "Duel": 310493,
+    "Ball Recovery": 227671,
+    "Clearance": 158517,
+    "Dribble": 146687
+   }
+  },
+  "second": {
+   "tipos": {
+    "int": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "shot_aerial_won": {
+   "tipos": {
+    "bool": 9194
+   },
+   "linhas": 9194,
+   "tipos_de_evento": {
+    "Shot": 9194
+   }
+  },
+  "shot_body_part_id": {
+   "tipos": {
+    "int": 108281
+   },
+   "linhas": 108281,
+   "tipos_de_evento": {
+    "Shot": 108281
+   }
+  },
+  "shot_body_part_name": {
+   "tipos": {
+    "str": 108281
+   },
+   "linhas": 108281,
+   "tipos_de_evento": {
+    "Shot": 108281
+   }
+  },
+  "shot_deflected": {
+   "tipos": {
+    "bool": 1474
+   },
+   "linhas": 1474,
+   "tipos_de_evento": {
+    "Shot": 1474
+   }
+  },
+  "shot_end_location_x": {
+   "tipos": {
+    "float": 108281
+   },
+   "linhas": 108281,
+   "tipos_de_evento": {
+    "Shot": 108281
+   }
+  },
+  "shot_end_location_y": {
+   "tipos": {
+    "float": 108281
+   },
+   "linhas": 108281,
+   "tipos_de_evento": {
+    "Shot": 108281
+   }
+  },
+  "shot_end_location_z": {
+   "tipos": {
+    "float": 75510
+   },
+   "linhas": 75510,
+   "tipos_de_evento": {
+    "Shot": 75510
+   }
+  },
+  "shot_first_time": {
+   "tipos": {
+    "bool": 33519
+   },
+   "linhas": 33519,
+   "tipos_de_evento": {
+    "Shot": 33519
+   }
+  },
+  "shot_follows_dribble": {
+   "tipos": {
+    "bool": 80
+   },
+   "linhas": 80,
+   "tipos_de_evento": {
+    "Shot": 80
+   }
+  },
+  "shot_freeze_frame.location_x": {
+   "tipos": {
+    "float": 1397782
+   },
+   "linhas": 1397782,
+   "tipos_de_evento": {}
+  },
+  "shot_freeze_frame.location_y": {
+   "tipos": {
+    "float": 1397782
+   },
+   "linhas": 1397782,
+   "tipos_de_evento": {}
+  },
+  "shot_freeze_frame.player_id": {
+   "tipos": {
+    "int": 1397782
+   },
+   "linhas": 1397782,
+   "tipos_de_evento": {}
+  },
+  "shot_freeze_frame.player_name": {
+   "tipos": {
+    "str": 1397782
+   },
+   "linhas": 1397782,
+   "tipos_de_evento": {}
+  },
+  "shot_freeze_frame.position_id": {
+   "tipos": {
+    "int": 1397782
+   },
+   "linhas": 1397782,
+   "tipos_de_evento": {}
+  },
+  "shot_freeze_frame.position_name": {
+   "tipos": {
+    "str": 1397782
+   },
+   "linhas": 1397782,
+   "tipos_de_evento": {}
+  },
+  "shot_freeze_frame.teammate": {
+   "tipos": {
+    "bool": 1397782
+   },
+   "linhas": 1397782,
+   "tipos_de_evento": {}
+  },
+  "shot_key_pass_id": {
+   "tipos": {
+    "str": 75700
+   },
+   "linhas": 75700,
+   "tipos_de_evento": {
+    "Shot": 75700
+   }
+  },
+  "shot_kick_off": {
+   "tipos": {
+    "bool": 3
+   },
+   "linhas": 3,
+   "tipos_de_evento": {
+    "Shot": 3
+   }
+  },
+  "shot_one_on_one": {
+   "tipos": {
+    "bool": 5494
+   },
+   "linhas": 5494,
+   "tipos_de_evento": {
+    "Shot": 5494
+   }
+  },
+  "shot_open_goal": {
+   "tipos": {
+    "bool": 1137
+   },
+   "linhas": 1137,
+   "tipos_de_evento": {
+    "Shot": 1137
+   }
+  },
+  "shot_outcome_id": {
+   "tipos": {
+    "int": 108281
+   },
+   "linhas": 108281,
+   "tipos_de_evento": {
+    "Shot": 108281
+   }
+  },
+  "shot_outcome_name": {
+   "tipos": {
+    "str": 108281
+   },
+   "linhas": 108281,
+   "tipos_de_evento": {
+    "Shot": 108281
+   }
+  },
+  "shot_redirect": {
+   "tipos": {
+    "bool": 223
+   },
+   "linhas": 223,
+   "tipos_de_evento": {
+    "Shot": 223
+   }
+  },
+  "shot_saved_off_target": {
+   "tipos": {
+    "bool": 477
+   },
+   "linhas": 477,
+   "tipos_de_evento": {
+    "Shot": 477
+   }
+  },
+  "shot_saved_to_post": {
+   "tipos": {
+    "bool": 364
+   },
+   "linhas": 364,
+   "tipos_de_evento": {
+    "Shot": 364
+   }
+  },
+  "shot_statsbomb_xg": {
+   "tipos": {
+    "float": 108281
+   },
+   "linhas": 108281,
+   "tipos_de_evento": {
+    "Shot": 108281
+   }
+  },
+  "shot_technique_id": {
+   "tipos": {
+    "int": 108281
+   },
+   "linhas": 108281,
+   "tipos_de_evento": {
+    "Shot": 108281
+   }
+  },
+  "shot_technique_name": {
+   "tipos": {
+    "str": 108281
+   },
+   "linhas": 108281,
+   "tipos_de_evento": {
+    "Shot": 108281
+   }
+  },
+  "shot_type_id": {
+   "tipos": {
+    "int": 108281
+   },
+   "linhas": 108281,
+   "tipos_de_evento": {
+    "Shot": 108281
+   }
+  },
+  "shot_type_name": {
+   "tipos": {
+    "str": 108281
+   },
+   "linhas": 108281,
+   "tipos_de_evento": {
+    "Shot": 108281
+   }
+  },
+  "substitution_outcome_id": {
+   "tipos": {
+    "int": 28039
+   },
+   "linhas": 28039,
+   "tipos_de_evento": {
+    "Substitution": 28039
+   }
+  },
+  "substitution_outcome_name": {
+   "tipos": {
+    "str": 28039
+   },
+   "linhas": 28039,
+   "tipos_de_evento": {
+    "Substitution": 28039
+   }
+  },
+  "substitution_replacement_id": {
+   "tipos": {
+    "int": 28044
+   },
+   "linhas": 28044,
+   "tipos_de_evento": {
+    "Substitution": 28044
+   }
+  },
+  "substitution_replacement_name": {
+   "tipos": {
+    "str": 28044
+   },
+   "linhas": 28044,
+   "tipos_de_evento": {
+    "Substitution": 28044
+   }
+  },
+  "tactics_formation": {
+   "tipos": {
+    "int": 20207
+   },
+   "linhas": 20207,
+   "tipos_de_evento": {
+    "Tactical Shift": 11737,
+    "Starting XI": 8470
+   }
+  },
+  "tactics_lineup.jersey_number": {
+   "tipos": {
+    "int": 222277
+   },
+   "linhas": 222277,
+   "tipos_de_evento": {}
+  },
+  "tactics_lineup.player_id": {
+   "tipos": {
+    "int": 222277
+   },
+   "linhas": 222277,
+   "tipos_de_evento": {}
+  },
+  "tactics_lineup.player_name": {
+   "tipos": {
+    "str": 222277
+   },
+   "linhas": 222277,
+   "tipos_de_evento": {}
+  },
+  "tactics_lineup.position_id": {
+   "tipos": {
+    "int": 222277
+   },
+   "linhas": 222277,
+   "tipos_de_evento": {}
+  },
+  "tactics_lineup.position_name": {
+   "tipos": {
+    "str": 222277
+   },
+   "linhas": 222277,
+   "tipos_de_evento": {}
+  },
+  "team_id": {
+   "tipos": {
+    "int": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "team_name": {
+   "tipos": {
+    "str": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "timestamp": {
+   "tipos": {
+    "str": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "type_id": {
+   "tipos": {
+    "int": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "type_name": {
+   "tipos": {
+    "str": 14874171
+   },
+   "linhas": 14874171,
+   "tipos_de_evento": {
+    "Pass": 4103274,
+    "Ball Receipt*": 3844731,
+    "Carry": 3204901,
+    "Pressure": 1394692,
+    "Ball Recovery": 461777,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Block": 168778
+   }
+  },
+  "under_pressure": {
+   "tipos": {
+    "bool": 3143655
+   },
+   "linhas": 3143655,
+   "tipos_de_evento": {
+    "Carry": 1131437,
+    "Pass": 646402,
+    "Ball Receipt*": 328495,
+    "Duel": 310493,
+    "Clearance": 196307,
+    "Dribble": 146706,
+    "Dispossessed": 110360,
+    "Foul Won": 109536
+   }
+  }
+ }
+}
