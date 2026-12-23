@@ -97,4 +97,9 @@ O pipeline de dados roda em ordem: `sb_02_limpar.py tudo`, `sb_03_consumo.py`, `
 - O xA não vê a posição dos defensores (o 360 cobre só parte dos jogos).
 - Não há Brasileirão nos dados abertos: o método é testado aqui e aplicado ao mercado brasileiro com a API-Football no projeto [contratacoes-cruzeiro](https://github.com/felipesoares-dados/contratacoes-cruzeiro).
 
+## Licença
+
+O código deste projeto está sob a licença [MIT](LICENSE): pode ser usado e adaptado, mantendo o crédito.
+Os dados e o logo são da StatsBomb e **não** entram nessa licença; valem os termos do [StatsBomb Open Data](https://github.com/statsbomb/open-data).
+
 Autor: Felipe Soares (estudos de ciência de dados). Dados: StatsBomb.
