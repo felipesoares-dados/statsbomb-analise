@@ -14,7 +14,7 @@ Estudo de método, com parte dos exercícios inspirada nas aulas da Futebol Inte
 Como a Argentina foi campeã, em linguagem simples e nas cores da seleção:
 
 - **[Apresentação em PDF](relatorios/slides/Copa_2022_como_a_Argentina_foi_campea.pdf)**, 9 slides: o caminho, o jeito de jogar, as finalizações, a reação à perda da bola, o espaço em campo, o ritmo dos jogadores e Messi x Mbappé.
-- **[Painel interativo](painel_copa/index.html)**: compara duas das 32 seleções, analisa cada um dos 680 jogadores que entraram em campo, compara dois jogadores e mostra os melhores da Copa. É um arquivo só: baixe e abra no navegador.
+- **[Painel interativo](https://felipesoares-dados.github.io/statsbomb-analise/painel_copa/)**: compara duas das 32 seleções, analisa cada um dos 680 jogadores que entraram em campo, compara dois jogadores e mostra os melhores da Copa. Abre direto no navegador.
 
 A Argentina foi a 2ª que menos deixou o rival finalizar e a 3ª em gols esperados por jogo. Teve cinco pênaltis a favor durante os jogos; sem contar pênaltis de ninguém, é a 6ª em gols esperados.
 
