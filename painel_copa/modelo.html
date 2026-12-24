@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copa de 2022: como a Argentina foi campeã</title>
+<meta name="description" content="Veja como a Argentina ganhou a Copa de 2022, compare seleções e jogadores e descubra os melhores do torneio.">
+<style>
+:root{--azul:#0f3d73;--a:#1f5fbf;--b:#e8710a;--txt:#1b2430;--fraco:#5a6472;--linha:#dfe4ea;--claro:#f3f6fa;--verde:#188038;--verm:#c5362b;--cinza:#8a93a0;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--txt);background:#fff}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:#8ec3ea;color:#0c2f57;padding:22px 0 0}
+h1{font-size:clamp(24px,4vw,32px);line-height:1.2;margin:0 0 16px}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav button{font:inherit;font-size:17px;color:#0c2f57;background:none;border:0;padding:12px 16px;cursor:pointer;white-space:nowrap;border-radius:6px 6px 0 0}
+nav button:hover{background:#a9d2f0}nav button[aria-selected=true]{background:#fff;color:var(--azul);font-weight:600}
+:focus-visible{outline:3px solid #f59b4b;outline-offset:2px}
+main.w{padding-top:28px;padding-bottom:40px;min-height:70vh}
+h2{font-size:clamp(23px,3.4vw,30px);line-height:1.2;margin:0 0 4px;text-wrap:balance}
+h3{font-size:18px;line-height:1.3;margin:0 0 4px}
+p{margin:0 0 10px}.sub,.nota{color:var(--fraco)}.sub{max-width:75ch;margin-bottom:18px}.nota{font-size:15px;margin:10px 0 0;max-width:85ch}
+.filtros{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;margin-bottom:12px}
+.campo{position:relative;flex:1 1 230px;min-width:0}.campo label{display:block;font-size:15px;font-weight:600;margin-bottom:4px}
+.campo input,.campo select{width:100%;font:inherit;padding:10px 12px;border:1px solid #aeb8c5;border-radius:6px;background:#fff;color:var(--txt);height:47px}
+.campo.pq{flex:0 1 210px}
+.op{position:absolute;z-index:5;left:0;right:0;top:100%;margin:2px 0 0;padding:4px;list-style:none;background:#fff;border:1px solid #aeb8c5;border-radius:6px;max-height:330px;overflow:auto;box-shadow:0 8px 24px #1b243026}
+.op li{padding:8px 10px;border-radius:4px;cursor:pointer;line-height:1.3}.op li span{display:block;font-size:14px;color:var(--fraco)}.op li[aria-selected=true]{background:#e4edfa}.op .vazio{cursor:default;color:var(--fraco)}
+.sug{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:24px;font-size:15px;color:var(--fraco)}
+.bt{font:inherit;font-size:15px;color:var(--azul);background:#fff;border:1px solid #aeb8c5;border-radius:6px;padding:6px 12px;cursor:pointer}.bt:hover{background:var(--claro)}.bt[aria-pressed=true]{background:var(--azul);border-color:var(--azul);color:#fff}
+.dois{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 40px;align-items:start}.dois.larg{grid-template-columns:minmax(0,1.22fr) minmax(0,1fr)}.dois.inv{grid-template-columns:minmax(0,1fr) minmax(0,1.22fr)}
+.quem{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;border-top:1px solid var(--linha);padding-top:18px;margin-bottom:10px}
+.quem h2{display:flex;align-items:center;gap:9px}.quem p{color:var(--fraco);font-size:15px;margin:2px 0 0}
+.mk{display:inline-block;width:13px;height:13px;flex:none;background:var(--a);border-radius:50%}.mk.b{background:var(--b);border-radius:1px;transform:rotate(45deg) scale(.86)}
+.veredito{font-size:20px;line-height:1.4;margin:16px 0 20px;max-width:62ch}
+svg{display:block;max-width:100%}svg text{font-family:inherit;fill:var(--txt)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:8px 6px;border-top:1px solid var(--linha);text-align:right;vertical-align:middle}
+th:first-child,td:first-child{text-align:left;padding-left:0}thead th{font-size:14px;color:var(--fraco);border-top:0;vertical-align:bottom}tbody th{font-weight:400}
+.gr th{font-weight:700;padding-top:16px;border-top:0}.v small{display:block;font-size:13px;color:var(--fraco);font-weight:400}.v.g{font-weight:700}
+.tr{width:34%;min-width:90px}.tri{position:relative;height:18px;background:linear-gradient(var(--linha),var(--linha)) 0 50%/100% 2px no-repeat;margin:0 7px}.tri i{position:absolute;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;background:var(--a);border-radius:50%;box-shadow:0 0 0 2px #fff}.tri i.b{background:var(--b);border-radius:1px;transform:rotate(45deg) scale(.86)}
+.cx{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);margin:14px 0 28px}
+.cx div{padding:12px 0}.cx b{display:block;font-size:30px;line-height:1.15;font-variant-numeric:tabular-nums}.cx span{font-size:15px;color:var(--fraco)}
+.bl{margin:0;padding:0;list-style:none}.bl li{display:grid;grid-template-columns:minmax(92px,150px) 1fr;gap:12px;align-items:center;padding:5px 0}.bl .ba{display:flex;align-items:center;gap:8px;padding-right:var(--res,40px)}
+.pc .ba{padding-right:190px}
+.bl i{height:20px;border-radius:0 4px 4px 0;background:var(--a);min-width:2px;flex:none}.bl em{font-style:normal;white-space:nowrap;font-variant-numeric:tabular-nums}.bl em small{color:var(--fraco);font-size:14px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px;margin:4px 0 8px;color:var(--txt)}.leg span{display:flex;align-items:center;gap:7px}.leg i:not(.mk){width:12px;height:12px;border-radius:2px;flex:none}
+.lista{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--linha)}.lista button{display:grid;grid-template-columns:28px 1fr auto;gap:8px;width:100%;font:inherit;color:inherit;text-align:left;background:none;border:0;border-top:1px solid var(--linha);padding:10px 8px;cursor:pointer;align-items:center}
+.lista button:hover{background:var(--claro)}.lista small{display:block;color:var(--fraco);font-size:14px;line-height:1.35}.lista b{font-weight:600}.lista em{font-style:normal;font-size:19px;font-weight:600;text-align:right}.lista em small{font-weight:400}
+.rola{max-height:640px;overflow:auto}.tabx{overflow-x:auto}
+details{margin-top:24px}summary{cursor:pointer;font-weight:600;color:var(--azul);padding:6px 0}
+.sec{margin-top:40px;padding-top:24px;border-top:1px solid var(--linha)}
+#dica{position:fixed;z-index:9;pointer-events:none;background:#1b2430;color:#fff;font-size:14px;line-height:1.4;padding:8px 11px;border-radius:6px;max-width:270px;display:none}
+footer{border-top:1px solid var(--linha);padding:18px 0 34px;font-size:15px;color:var(--fraco)}footer a{color:var(--azul)}
+@media(max-width:820px){.inv>div:last-child{order:-1}.inv .rola{max-height:430px;border-top:1px solid var(--linha)}.dois,.dois.larg,.dois.inv{grid-template-columns:minmax(0,1fr)}.quem{gap:0 18px}.campo.pq{flex:1 1 140px}}
+@media(max-width:520px){.pc .ba{padding-right:62px;flex-wrap:nowrap}.pc em small{display:block;line-height:1.2}.pc li{grid-template-columns:88px 1fr}.pc .ba{padding-right:118px}body{font-size:16px}.w{padding:0 16px}.tr{display:none}nav{margin:0 -16px;padding:0 16px}.cx{grid-template-columns:repeat(3,1fr)}.cx b{font-size:25px}.quem h2{font-size:20px}}
+.met{list-style:none;margin:14px 0 0;padding:0}.met li{padding:11px 0 9px;border-top:1px solid var(--linha)}.met li>div:first-child{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.met li>div:first-child span{font-weight:700;color:var(--azul);white-space:nowrap}.met p{font-size:15px;color:var(--fraco);margin:0}.met p b{color:var(--txt)}
+.fxa{position:relative;height:24px;margin:2px 8px;background:linear-gradient(var(--linha),var(--linha)) 0 50%/100% 2px no-repeat}.fxa i{position:absolute;top:50%;border-radius:50%}.fxa .o{width:9px;height:9px;margin:-4.5px 0 0 -4.5px;background:#8a93a0;opacity:.45}.fxa .h{width:16px;height:16px;margin:-8px 0 0 -8px;background:var(--a);box-shadow:0 0 0 2px #fff;z-index:1}.fxa .h.b{background:var(--b);border-radius:1px;transform:rotate(45deg) scale(.82)}
+.cmp .tr{width:40%}.cel{display:none}.top th:first-child{position:sticky;left:0;background:#fff;z-index:1}.cmp .v small{white-space:nowrap}
+.pas{color:var(--azul);font-weight:700;margin:0 0 2px}.ata{text-align:center;font-size:14px;color:var(--fraco);margin:2px 0 0}.pts{margin:4px 0 0;padding-left:20px}.pts li{margin-bottom:8px}.ler{margin-top:28px;background:#eef6fc;border-radius:6px;padding:14px 16px;max-width:none}
+.lk{font:inherit;color:var(--azul);background:none;border:0;padding:0;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:#a9bdd6;text-underline-offset:3px}.lk:hover{text-decoration-color:currentColor}
+.cal td{text-align:center;border:2px solid #fff;min-width:62px}.cal thead th{text-align:center;font-weight:400}.cal thead th:first-child{text-align:left}.cal tbody th{white-space:nowrap;padding-right:12px}.top{font-size:16px}.top thead th{font-size:13px;line-height:1.25;min-width:76px}
+.bm{position:relative;height:18px;margin:4px 0}.bm i{display:block;height:18px;background:var(--a);border-radius:0 4px 4px 0}.bm u{position:absolute;top:-3px;width:2px;height:24px;background:#1b2430;box-shadow:0 0 0 1.5px #fff}
+.fora{color:var(--fraco)}.bl.pos li{grid-template-columns:minmax(150px,250px) 1fr}.bl.pos small{display:block;color:var(--fraco);font-size:14px}.bl.pos{max-width:760px}h3 .mk{margin-right:5px}
+footer .w{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}footer img{height:26px;display:block}
+@media(max-width:520px){.cel{display:block;margin-top:4px}.cel .fxa{margin:2px 8px 2px 4px}.cmp td{min-width:78px}.solo{grid-template-columns:minmax(0,1fr)!important;gap:10px!important}.solo button{justify-self:start}.met li>div:first-child{font-size:16px}.bl.pos li{grid-template-columns:150px 1fr}.cal tbody th{white-space:normal;min-width:120px}}
+</style>
+</head>
+<body>
+<header><div class="w"><h1>Copa do Mundo de 2022</h1><nav role="tablist" aria-label="Análises"></nav></div></header>
+<main class="w" id="m"></main>
+<footer><div class="w"><span>Estudo de Felipe Soares, com dados abertos da StatsBomb. <a href="https://github.com/felipesoares-dados/statsbomb-analise">Como o estudo foi feito</a></span><img alt="StatsBomb" src="/*LOGO*/"></div></footer>
+<div id="dica" role="status"></div>
+<script>
+const D=/*DADOS*/;
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
+const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const sa=t=>String(t).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const nf=(v,c=0)=>v==null?'–':v.toLocaleString('pt-BR',{minimumFractionDigits:c,maximumFractionDigits:c});
+const pl=(n,s,p)=>nf(n)+' '+(n===1?s:p);
+const soma=(a,f)=>a.reduce((s,x)=>s+f(x),0);
+
+/* dica ao passar o mouse ou tocar */
+const dica=$('#dica');
+document.addEventListener('pointermove',mostra);document.addEventListener('pointerdown',mostra);
+function mostra(e){const t=e.target.closest&&e.target.closest('[data-d]');if(!t){dica.style.display='none';return}
+ dica.innerHTML=t.dataset.d;dica.style.display='block';const r=dica.getBoundingClientRect();dica.style.left=Math.max(8,Math.min(innerWidth-r.width-8,e.clientX+14))+'px';dica.style.top=(e.clientY+r.height+24>innerHeight?e.clientY-r.height-12:e.clientY+16)+'px'}
+
+/* campo com busca */
+let nc=0;
+function campo(el,rot,itens,ini,aoEscolher){const id='c'+(++nc);let atual=ini,sel=0,ach=[];
+ el.innerHTML=`<label for="${id}">${rot}</label><input id="${id}" role="combobox" aria-expanded="false" aria-controls="${id}l" autocomplete="off" spellcheck="false"><ul class="op" id="${id}l" role="listbox" hidden></ul>`;
+ const inp=$('input',el),ul=$('ul',el);inp.value=ini?ini.n:'';
+ const fecha=()=>{ul.hidden=true;inp.setAttribute('aria-expanded','false');inp.value=atual?atual.n:''};
+ const lista=()=>{const p=sa(inp.value).split(/\s+/).filter(Boolean);ach=(inp.dataset.m?itens.filter(x=>p.every(w=>x.k.includes(w))):itens);
+  if(p.length)ach=ach.map(x=>[x,(sa(x.n).startsWith(p.join(' '))?0:sa(x.n).includes(p[0])?1:2)]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]);ach=ach.slice(0,60);sel=0;
+  ul.innerHTML=ach.map((x,i)=>`<li role="option" data-i="${i}" aria-selected="${!i}">${esc(x.n)}<span>${esc(x.s)}</span></li>`).join('')||'<li class="vazio">Ninguém com esse nome na Copa de 2022.</li>';ul.hidden=false;ul.scrollTop=0;inp.setAttribute('aria-expanded','true')};
+ const pega=i=>{if(!ach[i])return;atual=ach[i];delete inp.dataset.m;fecha();inp.blur();aoEscolher(atual)};
+ inp.onfocus=()=>{delete inp.dataset.m;inp.select();lista()};inp.oninput=()=>{inp.dataset.m=1;lista()};inp.onblur=()=>setTimeout(fecha,120);
+ inp.onkeydown=e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=Math.max(0,Math.min(ach.length-1,sel+(e.key==='ArrowDown'?1:-1)));$$('li',ul).forEach((l,i)=>l.setAttribute('aria-selected',i===sel));$$('li',ul)[sel]?.scrollIntoView({block:'nearest'})}else if(e.key==='Enter'){e.preventDefault();pega(sel)}else if(e.key==='Escape')inp.blur()};
+ ul.onmousedown=e=>{e.preventDefault();const l=e.target.closest('[data-i]');if(l)pega(+l.dataset.i)};
+ return{por:x=>{atual=x;inp.value=x.n}}}
+
+/* gráfico de área: mais para fora é melhor */
+function area(el,ss){const W=Math.min(el.clientWidth||560,580),pq=W<470,fs=pq?11:14,R=W/2-(pq?62:122),H=2*R+(pq?108:128),cx=W/2,cy=R+(pq?44:52),n=M.length;
+ const pt=(i,v)=>{const a=-Math.PI/2+2*Math.PI*i/n,r=R*v/100;return[cx+r*Math.cos(a),cy+r*Math.sin(a)]},f=p=>p.map(v=>v.toFixed(1)).join(',');
+ let s='';for(const v of[25,50,75,100])s+=`<circle cx="${cx}" cy="${cy}" r="${R*v/100}" fill="${v===100?'#f7f9fc':'none'}" stroke="#d3dae3"/>`;
+ s=s.split('/>').filter(Boolean).reverse().join('/>')+'/>';
+ for(let i=0;i<n;i++)s+=`<line x1="${cx}" y1="${cy}" x2="${pt(i,100)[0].toFixed(1)}" y2="${pt(i,100)[1].toFixed(1)}" stroke="#e3e8ee"/>`;
+ for(const q of ss)s+=`<polygon points="${q.p.map((v,i)=>f(pt(i,v??0))).join(' ')}" fill="${q.c}" fill-opacity=".22" stroke="${q.c}" stroke-width="2.2" stroke-linejoin="round"/>`;
+ for(const v of[25,50,75])s+=`<text x="${cx+3}" y="${cy-R*v/100-3}" font-size="${pq?10:12}" style="fill:#5a6472">${v}</text>`;
+ ss.forEach((q,k)=>q.p.forEach((v,i)=>{const[x,y]=pt(i,v??0),r=pq?3.4:4.4;s+=k?`<rect x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" transform="rotate(45 ${x} ${y})" fill="${q.c}" stroke="#fff" stroke-width="1.5"/>`:`<circle cx="${x}" cy="${y}" r="${r}" fill="${q.c}" stroke="#fff" stroke-width="1.5"/>`}));
+ for(let i=0;i<n;i++){const a=-Math.PI/2+2*Math.PI*i/n,c=Math.cos(a),x=cx+(R+(pq?8:12))*c,y=cy+(R+(pq?10:14))*Math.sin(a),anc=Math.abs(c)<.1?'middle':c>0?'start':'end';
+  const t=rot(i,pq),h=fs*1.15,y0=y+fs*.35-(t.length-1)*h/2+(Math.sin(a)<-.9?-(t.length-1)*h/2:Math.sin(a)>.95?fs*1.9:0);
+  s+=t.map((l,j)=>`<text x="${x.toFixed(1)}" y="${(y0+j*h).toFixed(1)}" font-size="${fs}" text-anchor="${anc}">${l}</text>`).join('');
+  const p1=pt(i-.5,118),p2=pt(i+.5,118);s+=`<path d="M${cx},${cy}L${f(p1)}L${f(p2)}Z" fill="transparent" data-d="<b>${M[i][0]}</b>${M[i][2]?' (menos é melhor)':''}${ss.map(q=>`<br>${esc(q.n)}: ${q.p[i]==null?'sem dado':q.p[i]}`).join('')}"/>`}
+ el.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico de área: ${esc(ss.map(q=>q.n).join(' e '))}" style="margin:0 auto">${s}</svg>`+(pq?'<p class="nota">* Aqui menos é melhor: mais para fora é quem foi menos driblado.</p>':'')}
+function rot(i,pq){const n=M[i][0],g={'Foi driblado':['Foi driblado','(menos é melhor)'],'% de passes certos sob pressão':['% de passes','certos sob','pressão'],'Gols sem pênalti':['Gols sem','pênalti'],'Gols esperados':['Gols','esperados'],'Finalizações':['Finalizações']},p={'Foi driblado':['Foi','driblado*'],'Finalizações':['Finaliza-','ções'],'Interceptações':['Intercep-','tações']};if(pq&&p[n])return p[n];if(g[n])return g[n];const w=n.split(' '),o=[];let l='';for(const q of w){if((l+' '+q).trim().length>(pq?10:13)&&l){o.push(l);l=q}else l=(l+' '+q).trim()}return[...o,l]}
+
+/* tabela: cada linha uma estatística, com os dois jogadores */
+function tabela(A,B,comValor){let s=`<div class="tabx"><table><thead><tr><th>Estatística</th><th class="tr"></th><th>${esc(A.n)}</th><th>${esc(B.n)}</th></tr></thead><tbody>`,g='';
+ M.forEach((m,i)=>{if(m[1]!==g){g=m[1];s+=`<tr class="gr"><th colspan="4">${g}</th></tr>`}const a=A.p[i],b=B.p[i],d=a==null||b==null?0:a-b,c=(p,v,x)=>`<td class="v${x?' g':''}">${p==null?'–':p}${comValor?`<small>${val(i,v)}</small>`:''}</td>`;
+  s+=`<tr><th>${m[0]}${m[2]?' <small class="sub">(menos é melhor)</small>':''}</th><td class="tr"><div class="tri">${a==null?'':`<i style="left:${a}%"></i>`}${b==null?'':`<i class="b" style="left:${b}%"></i>`}</div></td>${c(a,A.v?.[i],d>=10)}${c(b,B.v?.[i],d<=-10)}</tr>`});
+ return s+'</tbody></table></div>'}
+function placar(A,B){let a=0,b=0,i=0,f=0;M.forEach((m,k)=>{const x=A.p[k],y=B.p[k];if(x==null||y==null)f++;else if(x-y>=10)a++;else if(y-x>=10)b++;else i++});return{a,b,i,f}}
+const como=(q)=>`Como ler: 80 quer dizer melhor que 80 em cada 100 ${q} da Copa de 2022. Mais para fora é sempre melhor. Compare ponta por ponta: o tamanho da área não é uma nota.`;
+
+/* ---------- base da Copa ---------- */
+const CEL='#4a90cf',ESC='#1f5fbf',DOU='#f6b40e',LAR='#e8710a',CIN='#a3abb6';
+const NOMES=['Gols esperados','Gols sem pênalti','Finalizações','Duelos de defesa ganhos','Interceptações','Duelos aéreos ganhos','Cortes na própria área','Foi driblado','Assistências esperadas','Passes para finalização','Passes para a área','Dribles certos','Pressões','Pressões ao perder a bola','Pressões no ataque','Passes que avançam','Conduções que avançam','Passes certos','% de passes certos sob pressão'];
+const GRU={'Ataque e finalização':'Ataque','Defesa e defesa de área':'Defesa','Criação':'Criação','Pressão e pós-perda':'Pressão','Construção':'Construção'};
+const M=D.crit.map((c,i)=>[NOMES[i],GRU[c[1]],c[2],c[3]]),PL={Lateral:'laterais',Zagueiro:'zagueiros',Volante:'volantes',Meia:'meias',Ponta:'pontas',Centroavante:'centroavantes'};
+const val=(i,v)=>v==null?'sem dado':M[i][3]?nf(v)+'%':nf(v,M[i][0]==='Passes certos'?1:2);
+const T=D.tm,UN=['minutos por jogo','por jogo, de até 32 metros','por jogo, de 32 metros ou mais','das jogadas de ataque perto do gol foram dela, e o resto, do rival','por jogo','por jogo: a soma da chance de gol de cada finalização','por jogo: finalizações com 20% de chance de gol ou mais','das roubadas de bola viraram finalização em até 15 segundos','do rival por jogo','do rival por jogo: a soma da chance de gol de cada finalização','das perdas de bola viraram finalização do rival em até 15 segundos','dos passes do rival nas costas da defesa deram certo','por jogo: vezes em que alguém aperta o rival que está com a bola','por jogo','das pressões foram feitas perto do gol do rival','por jogo, em escanteios, faltas e laterais','do rival por jogo, em escanteios, faltas e laterais'];
+const SE=D.sel.map(x=>({...x,s:x.j.at(-1).f==='Final'?(ganhou(x.j.at(-1))?'Campeã':'Vice'):x.j.at(-1).f==='3º lugar'?(ganhou(x.j.at(-1))?'3º lugar':'4º lugar'):`Parou ${({'Fase de grupos':'na fase de grupos',Oitavas:'nas oitavas',Quartas:'nas quartas'})[x.j.at(-1).f]}`,k:sa(x.n)}));
+const sel=n=>SE.find(x=>x.n===n),ARG=sel('Argentina'),PID=new Map(D.jog.map(x=>[x.i,x]));
+function ganhou(j){return j.g>j.c||(j.pe&&j.pe[0]>j.pe[1])}
+const media=i=>soma(D.sel,x=>x.v[i])/D.sel.length,tv=(i,v)=>nf(v,T[i][2])+(T[i][4]?'%':'');
+/* posição entre as 32: sempre pelo lado mais perto, para não deixar dúvida */
+function pos(i,v){const a=D.sel.filter(x=>x.v[i]>v+1e-9).length+1,b=D.sel.filter(x=>x.v[i]<v-1e-9).length+1;return a<=b?(a===1?'a que mais':a+'ª que mais'):(b===1?'a que menos':b+'ª que menos')}
+function faixa(i,hs){const vs=D.sel.map(x=>x.v[i]),a=Math.min(...vs),b=Math.max(...vs),X=v=>{const q=(v-a)/(b-a)*100;return T[i][3]<0?100-q:q},ns=hs.map(h=>h.n);
+ return`<div class="fxa">${D.sel.filter(x=>!ns.includes(x.n)).map(x=>`<i class="o" style="left:${X(x.v[i])}%" data-d="${esc(x.n)}: ${tv(i,x.v[i])}"></i>`).join('')}${hs.map((h,k)=>`<i class="h${k?' b':''}" style="left:${X(h.v[i])}%${h.cor?`;background:${h.cor}`:''}" data-d="<b>${esc(h.n)}</b>: ${tv(i,h.v[i])}"></i>`).join('')}</div>`}
+const UNI=i=>UN[i].replace(' por jogo: a soma',': a soma');
+function linhas(ix){return`<ul class="met">${ix.map(i=>`<li><div><b>${T[i][1]}</b><span>${pos(i,ARG.v[i])}</span></div>${faixa(i,[{...ARG,cor:CEL}])}<p><b>${tv(i,ARG.v[i])}</b> ${UN[i]}. Média das 32: ${tv(i,media(i))}</p></li>`).join('')}</ul>`}
+
+/* ---------- campos ---------- */
+const linhaC='stroke="#9aa5b3" stroke-width=".45" fill="none"';
+const riscos=meio=>`<rect x="0" y="0" width="80" height="${meio?60:120}" ${linhaC}/><rect x="18" y="0" width="44" height="18" ${linhaC}/><rect x="30" y="0" width="20" height="6" ${linhaC}/><path d="M32 18A10 10 0 0 0 48 18" ${linhaC}/><path d="M36 0V-1.6H44V0" ${linhaC}/>${meio?`<path d="M30 60A10 10 0 0 1 50 60" ${linhaC}/>`:`<path d="M0 60H80" ${linhaC}/><circle cx="40" cy="60" r="10" ${linhaC}/><rect x="18" y="102" width="44" height="18" ${linhaC}/><rect x="30" y="114" width="20" height="6" ${linhaC}/><path d="M32 102A10 10 0 0 1 48 102" ${linhaC}/><path d="M36 120V121.6H44V120" ${linhaC}/>`}`;
+const svgc=(meio,fundo,frente,rot,w)=>`<svg viewBox="-2 -3 84 ${meio?64.5:126}" style="width:100%;max-width:${w||(meio?520:330)}px;margin:0 auto" role="img" aria-label="${esc(rot)}">${fundo||''}${riscos(meio)}${frente||''}</svg>`;
+const seta='<p class="ata">↑ ataque para cima</p>';
+const lg=a=>`<div class="leg">${a.map(([c,t,f])=>`<span><i style="background:${c};${f==='o'?'border-radius:50%':f==='l'?'height:3px':''}"></i>${t}</span>`).join('')}</div>`;
+function chutes(P){const N=['Errada ou bloqueada','No gol, sem entrar','Gol'],C=[CIN,ESC,DOU],Q=[...P].sort((a,b)=>a[3]-b[3]||b[2]-a[2]),fora=P.filter(p=>p[0]<60).length,g=P.filter(p=>p[3]===2).length;
+ if(!P.length)return'<p class="nota">Nenhuma finalização.</p>';
+ return lg([[DOU,'Gol','o'],[ESC,'No gol, sem entrar','o'],[CIN,'Errada ou bloqueada','o']])+svgc(1,'',Q.filter(p=>p[0]>=60).map(p=>`<circle cx="${p[1]}" cy="${(120-p[0]).toFixed(1)}" r="${(.85+2.9*Math.sqrt(p[2])).toFixed(2)}" fill="${C[p[3]]}" fill-opacity="${p[3]===2?1:.72}" stroke="${p[3]===2?'#6b4b00':'#fff'}" stroke-width=".3" data-d="<b>${N[p[3]]}</b><br>Chance de gol: ${nf(p[2]*100)}%"/>`).join(''),'Mapa de finalizações')+`<p class="nota">${pl(P.length,'finalização','finalizações')} e ${pl(g,'gol','gols')}, sem contar pênaltis. Bola maior: mais chance de gol.${fora?` ${pl(fora,'chute','chutes')} de trás do meio-campo ${fora===1?'ficou':'ficaram'} fora do desenho.`:''}</p>`}
+const mist=(a,b,t)=>{const h=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16)),p=h(a),q=h(b);return'rgb('+p.map((v,i)=>Math.round(v+(q[i]-v)*Math.max(0,Math.min(1,t)))).join()+')'};
+function zonas(z,ny,oque){const n=soma(z,v=>v),mx=Math.max(...z)||1,w=80/ny;if(!n)return'<p class="nota">Nada para mostrar.</p>';let f='',t='';
+ z.forEach((v,i)=>{const x=i%ny,y=5-Math.floor(i/ny),q=v/mx;f+=`<rect x="${(x*w+.3).toFixed(2)}" y="${y*20+.3}" width="${(w-.6).toFixed(2)}" height="19.4" fill="${mist('#f3f8fd','#2b6cb0',q)}"/>`;t+=`<text x="${(x*w+w/2).toFixed(2)}" y="${y*20+11.6}" font-size="4.6" text-anchor="middle" style="fill:${q>.55?'#fff':'#1b2430'}">${nf(100*v/n)}%</text>`});
+ return svgc(0,f,t,'Mapa por zona do campo')+seta+`<p class="nota">${nf(n)} ${oque}. Cada quadro mostra quanto do total aconteceu ali; azul mais forte é mais.</p>`}
+/* espaço: azul = bom para a seleção escolhida. No "deu", o campo é girado para ela atacar sempre para cima */
+function espaco(e,deu){let G=deu?[...e.deu].reverse().map(v=>v==null?null:-v):e.gerou,f='';const w=80/12,h=120/18;
+ G.forEach((v,i)=>{const x=i%12,y=17-Math.floor(i/12);f+=`<rect x="${(x*w).toFixed(2)}" y="${(y*h).toFixed(2)}" width="${(w+.05).toFixed(2)}" height="${(h+.05).toFixed(2)}" fill="${v==null?'#fff':v>=0?mist('#f4f5f7','#1f5fbf',v/9):mist('#f4f5f7','#e8710a',-v/9)}" data-d="${v==null?'Poucas imagens deste ponto':deu?`Rival com ${v===0?'o mesmo espaço que':Math.abs(v)+(Math.abs(v)===1?' ponto':' pontos')+(v>0?' a menos que':' a mais que')} a média`:`${v===0?'Mesmo espaço que':Math.abs(v)+(Math.abs(v)===1?' ponto':' pontos')+(v>0?' a mais que':' a menos que')} a média`}"/>`});
+ return lg(deu?[[ESC,'Deu menos espaço que a média'],[LAR,'Deu mais espaço que a média']]:[[ESC,'Teve mais espaço que a média'],[LAR,'Teve menos espaço que a média']])+svgc(0,f,'',deu?'Espaço que deu ao rival':'Espaço que teve com a bola')+seta}
+function rede(r){const N=r.n,mx=Math.max(...N.map(n=>n[3]),1),ml=Math.max(...r.l.map(l=>l[2]),1);
+ return svgc(0,'',r.l.map(l=>{const a=N[l[0]],b=N[l[1]];return`<line x1="${a[2]}" y1="${120-a[1]}" x2="${b[2]}" y2="${120-b[1]}" stroke="${ESC}" stroke-opacity="${(.2+.5*l[2]/ml).toFixed(2)}" stroke-width="${(.35+2.2*l[2]/ml).toFixed(2)}" data-d="${esc(a[0])} e ${esc(b[0])}: ${l[2]} passes certos entre eles"/>`}).join('')+N.map(n=>`<circle cx="${n[2]}" cy="${120-n[1]}" r="${(1.5+2.2*Math.sqrt(n[3]/mx)).toFixed(2)}" fill="${ESC}" stroke="#fff" stroke-width=".5" data-d="<b>${esc(n[0])}</b><br>${n[3]} passes certos para estes companheiros"/>`).join('')+N.map(n=>`<text x="${Math.max(n[0].length*.79,Math.min(80-n[0].length*.79,n[2]))}" y="${(120-n[1]+6.4).toFixed(1)}" font-size="3.1" text-anchor="middle" stroke="#fff" stroke-width="1" paint-order="stroke">${esc(n[0])}</text>`).join(''),'Rede de passes',390)+seta+`<p class="nota">Os 11 que mais jogaram, na posição média de cada um. Linha mais grossa: mais passes entre os dois. Só aparecem duplas com ${r.c} passes ou mais.</p>`}
+function linhasMapa(L,leg,cor,txt){return lg(leg)+svgc(0,'',L.map(l=>`<g data-d="${txt(l)}"><line x1="${l[1]}" y1="${120-l[0]}" x2="${l[3]}" y2="${120-l[2]}" stroke="${cor(l)}" stroke-width=".75" stroke-opacity=".75"/><circle cx="${l[3]}" cy="${120-l[2]}" r="1.25" fill="${cor(l)}"/></g>`).join(''),'Mapa de jogadas')+seta}
+const pontosMapa=(L,leg,cor,txt)=>lg(leg)+svgc(0,'',L.map(l=>`<circle cx="${l[1]}" cy="${120-l[0]}" r="1.6" fill="${cor(l)}" fill-opacity=".85" stroke="#fff" stroke-width=".3" data-d="${txt(l)}"/>`).join(''),'Mapa de jogadas')+seta;
+
+const placarJ=j=>`${j.g} x ${j.c}${j.pe?` <small class="sub">(${j.pe[0]} x ${j.pe[1]} nos pênaltis)</small>`:''}`;
+const caminho=x=>`<div class="tabx"><table class="cam"><thead><tr><th>Jogo</th><th>Placar</th><th>Finalizações</th><th>Gols esperados</th></tr></thead><tbody>${x.j.map(j=>`<tr><th>${esc(j.v)}<br><small class="sub">${j.f}</small></th><td><b>${placarJ(j)}</b></td><td>${j.n[0]} x ${j.n[1]}</td><td>${nf(j.x[0],1)} x ${nf(j.x[1],1)}</td></tr>`).join('')}</tbody></table></div>`;
+const GE='Gols esperados é a soma da chance de gol de cada finalização: um pênalti vale perto de 0,8, e um chute de longe, perto de 0,03.';
+
+/* ---------- 1. Argentina ---------- */
+function argentina(el){const fase=(n,t,p,ix,h,mapa,alt)=>`<div class="sec dois"><div><p class="pas">${n}</p><h2>${t}</h2><p>${p}</p>${linhas(ix)}</div><div><h3>${h}</h3>${mapa}</div></div>`,r=D.jog.filter(x=>x.t==='Argentina'&&x.r).sort((a,b)=>b.m-a.m),RT=['Jogadas com a bola','Passes','Pressões','Segundos com a bola'];
+ const sep=[[0,'Minutos com a bola'],[3,'Domínio do campo de ataque'],[6,'Grandes chances por jogo'],[8,'Finalizações sofridas por jogo'],[12,'Pressões por jogo'],[10,'Perdas que viram finalização do rival']],med=(L,i)=>{const v=L.map(x=>x.v[i]).sort((a,b)=>a-b),m=v.length>>1;return v.length%2?v[m]:(v[m-1]+v[m])/2},Q=SE.filter(x=>x.j.some(j=>j.f==='Quartas')),G=SE.filter(x=>x.j.length===3);
+ el.innerHTML=`<h2>Como a Argentina foi campeã</h2><p class="veredito" style="margin-top:8px">Com paciência e segurança. Ficou muito com a bola, criou chances boas e quase não deixou o rival finalizar. Quando perdia a bola, apertava na hora.</p>
+ <div class="dois larg"><div><h3>O caminho, jogo a jogo</h3><p class="nota" style="margin:0 0 6px">O número da Argentina vem sempre primeiro.</p>${caminho(ARG)}</div><div><h3>O que chama atenção</h3><ul class="pts"><li>Criou mais que o rival nos sete jogos, até na derrota para a Arábia Saudita.</li><li>Só a Croácia finalizou mais que ela, e perdeu por 3 a 0.</li><li>Passou por duas disputas de pênaltis, contra Holanda e França.</li><li>Teve cinco pênaltis durante os jogos. Em gols esperados, é a 3ª que mais criou. Sem contar pênaltis de ninguém, é a 6ª. Nos dois casos, é a 2ª que menos cedeu.</li></ul><p class="nota">${GE}</p></div></div>
+ <div class="ler"><b>Como ler os gráficos abaixo.</b> Cada bolinha é uma das 32 seleções, e a azul grande é a Argentina. Nas estatísticas de defesa, mais à direita é quem sofreu menos; nas outras, é quem teve o número maior.</div>
+ ${fase('1. Com a bola','Tem paciência para sair de trás','Troca passes curtos e quase não dá chutão. Quando o caminho fecha, volta e recomeça.',[0,1,2,3],'Quem passou para quem na final contra a França',rede(ARG.j.at(-1).rd))}
+ ${fase('2. No ataque','Finaliza muito e de lugares bons','Não chuta por chutar: a maior parte das finalizações sai de dentro da área.',[4,5,6,7],'Todas as finalizações da Argentina',chutes(ARG.ch))}
+ ${fase('3. Quando perde a bola','Aperta na hora, em vez de correr para trás','Não é um time que pressiona a saída do rival o jogo todo. O forte é a reação logo depois de perder a bola, que mata o contra-ataque.',[13,12,14,10],'Onde a Argentina pressiona',zonas(ARG.pr,3,'pressões'))}
+ ${fase('4. Na defesa','Quase não deixa o rival finalizar','O rival até chegava perto da área, mas quase nunca conseguia finalizar.',[8,9,11],'Finalizações que os rivais conseguiram',chutes(ARG.so))}
+ <div class="sec"><p class="pas">5. Espaço</p><h2>Onde a campeã teve espaço e onde deu espaço</h2><p class="sub">Compara com a média da Copa, ponto por ponto do campo, quem chegaria primeiro na bola.</p><div class="dois"><div><h3>Quando a Argentina tinha a bola</h3>${espaco(ARG.e,0)}<p>Teve mais espaço no próprio campo, sobretudo pela esquerda. Teve menos perto da área do rival e do meio para a direita.</p></div><div><h3>Quando o rival tinha a bola</h3>${espaco(ARG.e,1)}<p>Perto da própria área, deu menos espaço, principalmente pelos lados. Deu mais no campo do rival, do lado esquerdo do desenho.</p></div></div><p class="nota">Conta feita com 49 mil imagens da posição dos jogadores na hora do passe. Elas não trazem a velocidade nem a direção da corrida, então o cálculo considera todos parados.</p></div>
+ <div class="sec"><p class="pas">6. Jogadores</p><h2>Quem fez o time andar</h2><p>De Paul foi o motor: ninguém participou tanto. Julián Álvarez tocou pouco na bola, mas foi quem mais pressionou. Toque no nome para ver a análise do jogador.</p>${lg([[mist('#ffffff','#4a90cf',.75),'Acima da média do time'],['#fff;border:1px solid #aeb8c5','Na média'],['#c9ced6','Abaixo da média do time']])}<div class="tabx"><table class="cal"><thead><tr><th>Jogador</th>${RT.map((t,k)=>`<th>${t}<br><small>média do time: ${nf(r[0].r[k][1],k>2?1:0)}</small></th>`).join('')}</tr></thead><tbody>${r.map(x=>`<tr><th><button class="lk" data-i="${x.i}">${esc(x.n)}</button><br><small class="sub">${nf(x.m)} min</small></th>${x.r.map(([v,m],k)=>{const q=(v/m-1)/.55;return`<td style="background:${q>=0?mist('#ffffff','#4a90cf',q*.85):mist('#ffffff','#a3abb6',-q*.85)}">${nf(v,k>2?1:0)}</td>`}).join('')}</tr>`).join('')}</tbody></table></div><p class="nota">Por 90 minutos, para quem jogou 270 minutos ou mais, sem o goleiro. "Segundos com a bola" é o tempo entre dominar e soltar: número baixo quer dizer que joga mais rápido.</p></div>
+ <div class="sec"><p class="pas">7. A Copa inteira</p><h2>O que separou quem foi longe de quem caiu cedo</h2><p>Quem chegou às quartas ficou mais com a bola, jogou mais perto do gol do rival, criou mais chances claras e deixou finalizar menos. Pressionar muito, sozinho, não separou ninguém.</p><div class="tabx"><table class="cam"><thead><tr><th>Estatística</th><th>8 que chegaram às quartas</th><th>16 que caíram na fase de grupos</th><th>Argentina</th></tr></thead><tbody>${sep.map(([i,t])=>`<tr><th>${t}</th><td><b>${tv(i,med(Q,i))}</b></td><td>${tv(i,med(G,i))}</td><td>${tv(i,ARG.v[i])}</td></tr>`).join('')}</tbody></table></div><p class="nota">É o valor do meio de cada grupo. São poucos jogos por seleção, com adversários diferentes: isso mostra o que andou junto com ir longe, não uma receita para ser campeão.</p></div>`;
+ $$('.lk',el).forEach(b=>b.onclick=()=>irJog(+b.dataset.i))}
+
+/* ---------- 2. seleções ---------- */
+const ORD=[...SE].sort((a,b)=>b.j.length-a.j.length||a.n.localeCompare(b.n)),MAPAS=[['ch','Finalizações'],['so','Finalizações sofridas'],['rd','Quem passa para quem'],['pr','Onde pressiona'],['re','Onde recupera a bola'],['eg','Espaço que teve com a bola'],['ed','Espaço que deu ao rival']];
+const es={a:ARG,b:sel('França'),m:'ch',ja:-1,jb:-1};
+function selecoes(el){el.innerHTML=`<h2>Comparar seleções</h2><p class="sub">Escolha duas das 32 seleções da Copa de 2022 e veja a campanha, o jeito de jogar e os mapas de cada uma.</p><div class="filtros"><div class="campo" id="ja"></div><div class="campo" id="jb"></div></div><div class="sug">Exemplos: </div><div id="r"></div>`;
+ const ca=campo($('#ja'),'Primeira seleção',ORD,es.a,x=>{es.a=x;es.ja=-1;des()}),cb=campo($('#jb'),'Segunda seleção',ORD,es.b,x=>{es.b=x;es.jb=-1;des()});
+ for(const[a,b]of[['Argentina','França'],['Brasil','Croácia'],['Marrocos','Espanha'],['Brasil','Argentina']]){const t=document.createElement('button');t.className='bt';t.textContent=`${a} x ${b}`;t.onclick=()=>{Object.assign(es,{a:sel(a),b:sel(b),ja:-1,jb:-1});ca.por(es.a);cb.por(es.b);des()};$('.sug').append(t)}
+ const mapa=(x,k)=>{const j=x.j.at(es[k])||x.j.at(-1);return es.m==='ch'?chutes(x.ch):es.m==='so'?chutes(x.so):es.m==='pr'?zonas(x.pr,3,'pressões'):es.m==='re'?zonas(x.re,3,'desarmes, interceptações, recuperações, bloqueios e cortes'):es.m==='eg'?espaco(x.e,0):es.m==='ed'?espaco(x.e,1):`<div class="campo" style="margin-bottom:10px"><label for="s${k}">Jogo</label><select id="s${k}">${x.j.map((q,i)=>`<option value="${i}"${q===j?' selected':''}>${q.f}: ${esc(x.n)} ${q.g} x ${q.c} ${esc(q.v)}</option>`).join('')}</select></div>${rede(j.rd)}`};
+ const maps=()=>{$('#mp').innerHTML=[['a','ja',''],['b','jb',' b']].map(([q,k,c])=>`<div><h3><i class="mk${c}"></i> ${esc(es[q].n)}</h3>${mapa(es[q],k)}</div>`).join('');for(const k of['ja','jb'])if($('#s'+k))$('#s'+k).onchange=e=>{es[k]=+e.target.value;maps()};$('#mn').textContent=/^e/.test(es.m)?'Compara com a média da Copa quem chegaria primeiro na bola em cada ponto do campo, com todos parados. Nos dois mapas, a seleção ataca para cima.':''};
+ const des=()=>{const{a,b}=es;history.replaceState(null,'',`#selecoes/${a.k}/${b.k}`);if(a===b){$('#r').innerHTML='<p>É a mesma seleção dos dois lados. Troque uma delas.</p>';return}
+  let g='';$('#r').innerHTML=`<div class="quem">${[[a,''],[b,' b']].map(([x,c])=>`<div><h2><i class="mk${c}"></i>${esc(x.n)}</h2><p>${x.s}. ${pl(x.j.length,'jogo','jogos')}, ${pl(soma(x.j,j=>j.g),'gol','gols')} a favor e ${soma(x.j,j=>j.c)} contra</p></div>`).join('')}</div>
+  <div class="sec" style="border:0;margin-top:22px;padding-top:0"><h3>Jeito de jogar, entre as 32 seleções</h3><p class="nota" style="margin:0 0 4px">As bolinhas cinza são as outras seleções. Nas estatísticas de defesa, mais à direita é quem sofreu menos; nas outras, é quem teve o número maior.</p><div class="tabx"><table class="cmp"><thead><tr><th>Estatística</th><th class="tr"></th><th>${esc(a.n)}</th><th>${esc(b.n)}</th></tr></thead><tbody>${T.map((m,i)=>{let s='';if(m[0]!==g){g=m[0];s=`<tr class="gr"><th colspan="4">${g}</th></tr>`}const c=(x,y)=>`<td class="v${m[3]&&tv(i,x.v[i])!==tv(i,y.v[i])&&(x.v[i]-y.v[i])*m[3]>0?' g':''}">${tv(i,x.v[i])}<small>${pos(i,x.v[i])}</small></td>`;return s+`<tr><th data-d="${esc(m[1])}: ${esc(UN[i].replace('foram dela','foram da seleção'))}">${m[1]}<div class="cel">${faixa(i,[a,b])}</div></th><td class="tr">${faixa(i,[a,b])}</td>${c(a,b)}${c(b,a)}</tr>`}).join('')}</tbody></table></div><p class="nota">Números por jogo, ou em porcentagem. O negrito marca quem foi melhor; no que é só estilo de jogo, ninguém fica em negrito. ${GE}</p></div>
+  <div class="sec"><div class="filtros"><div class="campo" style="flex:0 1 330px"><label for="mm">Mapa</label><select id="mm">${MAPAS.map(([k,t])=>`<option value="${k}"${k===es.m?' selected':''}>${t}</option>`).join('')}</select></div></div><div class="dois" id="mp"></div><p class="nota" id="mn"></p></div>
+  <div class="dois sec"><div><h3>Campanha: ${esc(a.n)}</h3>${caminho(a)}</div><div><h3>Campanha: ${esc(b.n)}</h3>${caminho(b)}</div></div>`;
+  $('#mm').onchange=e=>{es.m=e.target.value;maps()};maps()};des()}
+
+/* ---------- 3. jogador ---------- */
+const JG=D.jog.map(x=>({...x,s:`${x.o?x.o+', ':''}${x.t}, ${pl(x.v[0],'jogo','jogos')}`,k:sa(`${x.n} ${x.t} ${x.o}`)})).sort((a,b)=>b.v[1]-a.v[1]||b.m-a.m),jid=i=>JG.find(x=>x.i===i);
+const ej={x:JG.find(x=>x.n==='Lionel Messi'),m:'z'};
+const irJog=i=>{ej.x=jid(i);ej.m='z';vai('jogador')};
+const MJ=[['z','Onde joga'],['s','Finalizações'],['pf','Passes que viraram finalização'],['co','Avanços com a bola no pé'],['dr','Dribles'],['pe','Bolas perdidas']];
+const comSel=t=>({Brasil:'do Brasil',Japão:'do Japão',Uruguai:'do Uruguai',México:'do México',Equador:'do Equador',Canadá:'do Canadá',Marrocos:'do Marrocos',Senegal:'do Senegal',Catar:'do Catar',Irã:'do Irã','País de Gales':'do País de Gales','Estados Unidos':'dos Estados Unidos',Portugal:'de Portugal',Gana:'de Gana',Camarões:'de Camarões'})[t]||'da '+t;
+function jogador(el){el.innerHTML=`<h2>Análise de um jogador</h2><p class="sub">Os ${JG.length} jogadores que entraram em campo na Copa de 2022. Só contam os jogos da Copa, sem as disputas de pênaltis.</p><div class="filtros"><div class="campo" id="ja" style="flex:0 1 480px"></div></div><div class="sug">Exemplos: </div><div id="r"></div>`;
+ const c=campo($('#ja'),'Jogador ou seleção',JG,ej.x,x=>{ej.x=x;des()});for(const n of['Lionel Messi','Kylian Mbappé','Neymar','Luka Modrić','Achraf Hakimi']){const x=JG.find(x=>x.n.startsWith(n));if(x){const t=document.createElement('button');t.className='bt';t.textContent=x.n;t.onclick=()=>{ej.x=x;c.por(x);des()};$('.sug').append(t)}}
+ const mapa=()=>{const x=ej.x,L=x[ej.m]||[],v='<p class="nota">Nada para mostrar neste mapa.</p>';$('#mj').innerHTML=ej.m==='z'?(x.z?zonas(x.z,4,'jogadas com a bola'):v):ej.m==='s'?chutes(PID.get(x.i).s):!L.length?v:
+  ej.m==='pf'?linhasMapa(L,[[DOU,'Virou gol','l'],[ESC,'Virou finalização','l']],l=>l[4]?DOU:ESC,l=>l[4]?'Assistência: o passe virou gol':'O companheiro finalizou')+`<p class="nota">${pl(L.length,'passe','passes')}. A bolinha marca onde o passe chegou.</p>`:
+  ej.m==='co'?linhasMapa(L,[[ESC,'Avanço com a bola','l']],()=>ESC,()=>'Levou a bola para perto do gol')+`<p class="nota">${pl(L.length,'avanço','avanços')} em que levou a bola no pé para bem mais perto do gol. A bolinha marca onde terminou.</p>`:
+  ej.m==='dr'?pontosMapa(L,[[ESC,'Passou','o'],[CIN,'Não passou','o']],l=>l[2]?ESC:CIN,l=>l[2]?'Drible certo':'Drible errado')+`<p class="nota">${pl(L.length,'drible tentado','dribles tentados')} e ${pl(soma(L,l=>l[2]),'certo','certos')}.</p>`:
+  pontosMapa(L,[[LAR,'Foi desarmado','o'],[CIN,'Errou o domínio','o']],l=>l[2]?LAR:CIN,l=>l[2]?'Foi desarmado':'Errou o domínio')+`<p class="nota">${pl(L.length,'bola perdida','bolas perdidas')}. Drible errado aparece no mapa de dribles.</p>`};
+ const des=()=>{const x=ej.x,v=x.v,G=sel(x.t).j,cp=D.comp.find(c=>c.i===x.i);history.replaceState(null,'',`#jogador/${x.i}`);
+  const cx=[[v[0],v[0]===1?'jogo':'jogos'],[nf(x.m),'minutos'],...(x.g?[[v[8],v[8]===1?'defesa':'defesas'],[G.filter(j=>x.j.some(q=>q[0]===j.m&&q[1]>=90)&&!j.c).length,'jogos inteiros sem sofrer gol']]:[[v[1],(v[1]===1?'gol':'gols')+(v[2]?`, ${v[2]} de pênalti`:'')],[v[3],v[3]===1?'assistência':'assistências'],[v[4],v[4]===1?'finalização':'finalizações'],[v[5],v[5]===1?'passe para finalização':'passes para finalização'],[v[6],v[6]===1?'drible certo':'dribles certos'],[v[7],v[7]===1?'bola roubada':'bolas roubadas']])];
+  const R=[['Jogadas com a bola',0,'Participa mais que a média do time','Participa menos que a média do time'],['Passes',0,'Passa mais que a média do time','Passa menos que a média do time'],['Pressões',0,'Pressiona mais que a média do time','Pressiona menos que a média do time'],['Segundos com a bola',1,'Segura mais a bola que a média do time','Solta a bola mais rápido que a média do time']];
+  $('#r').innerHTML=`<div class="quem solo" style="grid-template-columns:1fr auto;align-items:center"><div><h2>${esc(x.n)}</h2><p>${x.o?`${x.o} `:'Jogador '}${comSel(x.t)}${x.o&&!x.g?'. É a posição que mais ocupou nesta Copa':''}</p></div>${cp?'<button class="bt" id="ir">Comparar com outro jogador</button>':''}</div><div class="cx">${cx.map(([b,t])=>`<div><b>${b}</b><span>${t}</span></div>`).join('')}</div>
+  <div class="dois"><div><div class="campo" style="margin-bottom:12px"><label for="mm">Mapa</label><select id="mm">${MJ.map(([k,t])=>`<option value="${k}"${k===ej.m?' selected':''}>${t}</option>`).join('')}</select></div><div id="mj"></div></div>
+  <div>${x.r?`<h3>Ritmo: está acima da média do time?</h3>${lg([[ESC,esc(x.n)]])}<ul class="met">${R.map((q,k)=>{const[a,m]=x.r[k],mx=Math.max(a,m)*1.12||1,d=a/m-1;return`<li><div><b>${q[0]}</b><span>${a==null?'–':nf(a,q[1])}</span></div><div class="bm" data-d="${esc(x.n)}: ${nf(a,q[1])}<br>Média do time: ${nf(m,q[1])}"><i style="width:${a/mx*100}%"></i><u style="left:${m/mx*100}%"></u></div><p>${Math.abs(d)<.05?'Na média do time':d>0?q[2]:q[3]} (${nf(m,q[1])})</p></li>`}).join('')}</ul><p class="nota">Por 90 minutos. O risco preto é a média da seleção dele. "Segundos com a bola" é o tempo entre dominar e soltar.</p>`:`<h3>Ritmo</h3><p class="nota">${x.g?'O ritmo não é calculado para goleiros.':'Jogou menos de 270 minutos, pouco para medir o ritmo com segurança.'}</p>`}
+  <h3 style="margin-top:28px">Jogo a jogo</h3><div class="tabx"><table class="cam"><thead><tr><th>Jogo</th><th>Placar</th><th>Minutos</th><th>Gols</th><th>Assist.</th></tr></thead><tbody>${G.map(j=>{const q=x.j.find(q=>q[0]===j.m);return`<tr${q?'':' class="fora"'}><th>${esc(j.v)}<br><small class="sub">${j.f}</small></th><td>${placarJ(j)}</td>${q?`<td>${q[1]||'menos de 1'}</td><td>${q[2]||''}</td><td>${q[3]||''}</td>`:'<td colspan="3">não jogou</td>'}</tr>`}).join('')}</tbody></table></div><p class="nota">Os minutos incluem os acréscimos e a prorrogação.</p></div></div>`;
+  if(cp)$('#ir').onclick=()=>{ec.a=CP.find(c=>c.i===x.i);if(ec.b===ec.a)ec.b=CP.find(c=>c!==ec.a&&c.o===ec.a.o);vai('comparar')};$('#mm').onchange=e=>{ej.m=e.target.value;mapa()};mapa()};des()}
+
+/* ---------- 4. comparar jogadores ---------- */
+const CP=D.comp.map(x=>({...x,s:`${x.o}, ${x.t}, ${nf(x.m)} min`,k:sa(`${x.n} ${x.t} ${x.o}`)})).sort((a,b)=>PID.get(b.i).v[1]-PID.get(a.i).v[1]||b.m-a.m),cn=n=>CP.find(x=>x.n===n),ec={a:cn('Lionel Messi'),b:cn('Kylian Mbappé')};
+function comparar(el){el.innerHTML=`<h2>Comparar dois jogadores</h2><p class="sub">Escolha dois entre os ${CP.length} que jogaram 270 minutos ou mais na Copa de 2022, o mesmo que três jogos inteiros. Goleiros não entram.</p><div class="filtros"><div class="campo" id="ja"></div><div class="campo" id="jb"></div></div><div class="sug">Exemplos: </div><div id="r"></div>`;
+ const ca=campo($('#ja'),'Primeiro jogador',CP,ec.a,x=>{ec.a=x;des()}),cb=campo($('#jb'),'Segundo jogador',CP,ec.b,x=>{ec.b=x;des()});
+ for(const[a,b]of[['Lionel Messi','Kylian Mbappé'],['Neymar','Ángel Di María'],['Enzo Fernández','Luka Modrić'],['Achraf Hakimi','Nahuel Molina']])if(cn(a)&&cn(b)){const t=document.createElement('button');t.className='bt';t.textContent=`${a} x ${b}`;t.onclick=()=>{ec.a=cn(a);ec.b=cn(b);ca.por(ec.a);cb.por(ec.b);des()};$('.sug').append(t)}
+ const des=()=>{const{a,b}=ec;history.replaceState(null,'',`#comparar/${a.i}/${b.i}`);if(a===b){$('#r').innerHTML='<p>É o mesmo jogador dos dois lados. Troque um deles.</p>';red=()=>{};return}
+  const s=placar(a,b),dif=a.o!==b.o,[g,p,ng,np]=s.a>=s.b?[a,b,s.a,s.b]:[b,a,s.b,s.a],A={...a,c:'#1f5fbf'},B={...b,c:'#e8710a'};
+  $('#r').innerHTML=`<div class="quem">${[[a,''],[b,' b']].map(([x,c])=>{const v=PID.get(x.i).v;return`<div><h2><i class="mk${c}"></i>${esc(x.n)}</h2><p>${x.o} ${comSel(x.t)}. ${nf(x.m)} minutos, ${pl(v[1],'gol','gols')} e ${pl(v[3],'assistência','assistências')}</p></div>`}).join('')}</div>
+  <p class="veredito">${ng===np?`Equilíbrio: cada um leva vantagem em ${ng} das 19 estatísticas`:`<b>${esc(g.n)}</b> leva vantagem em ${ng} das 19 estatísticas, e ${esc(p.n)}, em ${np}`}. ${s.i?`Em ${s.i}, ${s.i===1?'são parecidos':'eles são parecidos'}.`:''}</p><div class="dois larg"><div><div id="ar"></div></div><div>${tabela(A,B,1)}</div></div>
+  <p class="nota">${como(dif?'jogadores da mesma posição':PL[a.o])} Na tabela, o número pequeno é o valor por 90 minutos, ou a porcentagem, e o negrito marca vantagem de 10 pontos ou mais. As ações sem a bola descontam o tempo que o rival ficou com ela.</p>${dif?`<p class="nota"><b>Atenção:</b> eles jogaram em posições diferentes (${a.o.toLowerCase()} e ${b.o.toLowerCase()}), e cada um é medido contra jogadores da própria posição.</p>`:''}<p class="nota">A Copa tem no máximo sete jogos: os números mostram como foi o torneio, não quem é melhor na carreira.</p>`;
+  red=()=>area($('#ar'),[A,B]);red()};des()}
+
+/* ---------- 5. melhores ---------- */
+const TQ=['Passes certos','Finalizações','Gols sem pênalti','Avanços com a bola','Bolas perdidas (menos é melhor)','Jogadas para a área','Dribles certos','Gols esperados','Assistências esperadas'];let po='Zagueiro';
+function melhores(el){const cor=p=>p>=50?mist('#ffffff','#4a90cf',(p-50)/50*.95):mist('#ffffff','#f0a15e',(50-p)/50*.95);
+ el.innerHTML=`<h2>Os melhores da Copa</h2><p class="veredito" style="margin-top:8px">Di María e Messi, os dois da campeã, ficaram à frente de Mbappé e Neymar entre os jogadores de ataque.</p><h3>Os 20 melhores do meio para a frente</h3><p class="sub" style="margin-bottom:8px">A nota é a média das nove estatísticas, todas com o mesmo peso, entre os ${D.frente} meias e atacantes que jogaram 270 minutos ou mais. Toque no nome para ver a análise.</p>${lg([[cor(100),'Entre os melhores'],['#fff;border:1px solid #aeb8c5','No meio'],[cor(0),'Entre os piores']])}<div class="tabx"><table class="cal top"><thead><tr><th>Jogador</th><th>Nota de 0 a 100</th>${TQ.map(t=>`<th>${t}</th>`).join('')}</tr></thead><tbody>${D.top.map((x,k)=>`<tr><th>${k+1}. <button class="lk" data-i="${x.i}">${esc(x.n)}</button><br><small class="sub">${esc(x.t)}, ${x.m} min</small></th><td><b>${nf(x.nota,0)}</b></td>${x.v.map((v,i)=>`<td style="background:${cor(x.p[i])}" data-d="${TQ[i].replace(' (menos é melhor)','')}: melhor que ${Math.min(99,x.p[i])} em cada 100">${nf(v,i?1:0)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="nota">Os números são por 90 minutos. Centroavantes que só finalizam caem nesta conta, porque ela também cobra passe, drible e condução. Di María lidera com só 305 minutos: menos jogos deixam o número menos firme.</p>
+ <div class="sec"><h2>E na defesa e na marcação?</h2><p class="sub">Aqui o peso muda conforme a posição, e cada jogador é medido contra os da mesma função. Por isso esta nota não se compara com a da tabela acima.</p><div class="sug" id="ps"></div><p id="pw"></p><ul class="bl pos" id="pl"></ul><p class="nota">Nota de 0 a 100 entre quem jogou 270 minutos ou mais. O peso de cada parte do jogo é uma escolha do autor do estudo. A posição é a que o jogador mais ocupou nesta Copa: Rodri, por exemplo, jogou de zagueiro pela Espanha.</p></div>`;
+ $$('.lk',el).forEach(b=>b.onclick=()=>irJog(+b.dataset.i));
+ const des=()=>{$('#ps').innerHTML=['Zagueiro','Lateral','Volante'].map(p=>`<button class="bt" aria-pressed="${p===po}">${p}</button>`).join('');$$('#ps button').forEach(b=>b.onclick=()=>{po=b.textContent;des()});const L=D.comp.filter(c=>c.o===po).sort((a,b)=>b.nota-a.nota),w=D.cats.map((c,i)=>[({'Ataque e finalização':'ataque','Defesa e defesa de área':'defesa','Criação':'criação','Pressão e pós-perda':'pressão','Construção':'saída de bola'})[c],D.pesos[po][i]]).sort((a,b)=>b[1]-a[1]);
+  $('#pw').textContent=`Os 10 melhores entre ${L.length} ${PL[po]}. O que mais pesa: ${w.slice(0,3).map(([c,v])=>`${c} (${nf(100*v)}%)`).join(', ')}.`;$('#pl').innerHTML=L.slice(0,10).map((x,k)=>`<li><span>${k+1}. <button class="lk" data-i="${x.i}">${esc(x.n)}</button><small>${esc(x.t)}</small></span><span class="ba"><i style="width:${x.nota}%"></i><em>${nf(x.nota,0)}</em></span></li>`).join('');$$('#pl .lk').forEach(b=>b.onclick=()=>irJog(+b.dataset.i))};des()}
+
+const ABAS=[['argentina','Como a Argentina foi campeã',argentina],['selecoes','Comparar seleções',selecoes],['jogador','Análise de um jogador',jogador],['comparar','Comparar dois jogadores',comparar],['melhores','Os melhores da Copa',melhores]];
+let red=()=>{},tm;
+function vai(id){const a=ABAS.find(x=>x[0]===id)||ABAS[0];$('nav').innerHTML=ABAS.map(x=>`<button role="tab" aria-selected="${x===a}" data-a="${x[0]}">${x[1]}</button>`).join('');$$('nav button').forEach(b=>b.onclick=()=>vai(b.dataset.a));$('nav [aria-selected=true]').scrollIntoView({block:'nearest',inline:'center'});
+ history.replaceState(null,'','#'+a[0]);red=()=>{};const s=document.createElement('section');$('#m').replaceChildren(s);a[2](s);scrollTo(0,0)}
+function abre(){const[h,a,b]=decodeURIComponent(location.hash.slice(1)).split('/'),q=(L,f)=>L.find(f);if(h==='selecoes'){const x=q(SE,x=>x.k===a),y=q(SE,x=>x.k===b);if(x&&y)Object.assign(es,{a:x,b:y,ja:-1,jb:-1})}if(h==='jogador'&&jid(+a))ej.x=jid(+a);if(h==='comparar'){const x=q(CP,x=>x.i===+a),y=q(CP,x=>x.i===+b);if(x&&y)Object.assign(ec,{a:x,b:y})}vai(h)}
+addEventListener('hashchange',abre);let lw=innerWidth;addEventListener('resize',()=>{if(innerWidth===lw)return;lw=innerWidth;clearTimeout(tm);tm=setTimeout(()=>red(),120)});abre();
+</script>
+</body>
+</html>

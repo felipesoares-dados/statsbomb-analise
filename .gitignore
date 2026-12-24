@@ -7,3 +7,6 @@ referencias/log_*.txt
 __pycache__/
 .ipynb_checkpoints/
 .venv/
+# intermediários e amostras do painel da Copa
+painel_copa/espaco_total.npz
+relatorios/slides/*amostra_*

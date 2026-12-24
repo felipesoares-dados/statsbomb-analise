@@ -9,6 +9,17 @@ Fonte dos dados: **[StatsBomb Open Data](https://github.com/statsbomb/open-data)
 
 Estudo de método, com parte dos exercícios inspirada nas aulas da Futebol Interativo (Ciência de Dados). Projeto irmão, com jogadores do mercado brasileiro: [contratacoes-cruzeiro](https://github.com/felipesoares-dados/contratacoes-cruzeiro).
 
+## Copa de 2022: painel e apresentação
+
+Como a Argentina foi campeã, em linguagem simples e nas cores da seleção:
+
+- **[Apresentação em PDF](relatorios/slides/Copa_2022_como_a_Argentina_foi_campea.pdf)**, 9 slides: o caminho, o jeito de jogar, as finalizações, a reação à perda da bola, o espaço em campo, o ritmo dos jogadores e Messi x Mbappé.
+- **[Painel interativo](painel_copa/index.html)**: compara duas das 32 seleções, analisa cada um dos 680 jogadores que entraram em campo, compara dois jogadores e mostra os melhores da Copa. É um arquivo só: baixe e abra no navegador.
+
+A Argentina foi a 2ª que menos deixou o rival finalizar e a 3ª em gols esperados por jogo. Teve cinco pênaltis a favor durante os jogos; sem contar pênaltis de ninguém, é a 6ª em gols esperados.
+
+![O jeito de jogar da Argentina comparado com as outras seleções](relatorios/slides/Copa_2022/slide_3_jeito_de_jogar.png)
+
 ## Resultados até agora
 
 **xA por modelo** ([Passo_01](notebooks/Passo_01_xa_assistencia_esperada.ipynb))
@@ -67,8 +78,9 @@ Estudo de método, com parte dos exercícios inspirada nas aulas da Futebol Inte
 ├── referencias/
 │   ├── 02_regras_de_limpeza.md   <- regras, decisões e conferências
 │   └── xa_modelo_validacao.json
-├── relatorios/               <- páginas e tabelas; imagens/ com as figuras
-└── scripts/                  <- sb_01 esquema → sb_02 limpeza → sb_03 métricas → sb_04 xA → sb_05 comparador → sb_06 360 → sb_07 defesa
+├── painel_copa/              <- painel da Copa de 2022 (index.html abre no navegador)
+├── relatorios/               <- páginas e tabelas; imagens/ com as figuras; slides/ com a apresentação da Copa
+└── scripts/                  <- sb_01 esquema → sb_02 limpeza → sb_03 métricas → sb_04 xA → sb_05 comparador → sb_06 360 → sb_07 defesa; copa_* = painel e slides da Copa
 ```
 
 | Notebook | O que mostra |
@@ -90,6 +102,8 @@ python -X utf8 -E scripts\executar_notebooks.py Passo_01  # executa e salva as s
 
 O pipeline de dados roda em ordem: `sb_02_limpar.py tudo`, `sb_03_consumo.py`, `sb_04_xa_modelo.py` (com scikit-learn),
 `sb_04b_xa_jogadores.py`, `sb_06_espaco_360.py`, `sb_07_defesa.py`. Antes, baixe o [open-data](https://github.com/statsbomb/open-data) e aponte a pasta `data` na variável de ambiente `STATSBOMB_DATA`. Os Passos 02, 04, 05 e 06 usam um ambiente com `mplsoccer` e `ipywidgets` (kernel `machine_learning`).
+
+O painel da Copa: `copa_espaco.py`, `copa_dados.py` e `copa_gerar.py`. Os slides: `copa_slides.py` e `copa_slides_pagina.py` (este usa `pymupdf`).
 
 ## Limites conhecidos
 
